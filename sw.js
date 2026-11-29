@@ -1,5 +1,5 @@
-/* 语之境界 service worker v2.5.2 — 网络优先+缓存兜底(保证每日更新), 静态资源缓存优先 */
-const CACHE = "yunyu-quest-v2.5.2";
+/* 语之境界 service worker v2.5.4 — 网络优先+缓存兜底(保证每日更新), 静态资源缓存优先 */
+const CACHE = "yunyu-quest-v2.5.4";
 const CORE = ["./", "manifest.json", "icon-192.png", "icon-512.png"];
 self.addEventListener("install", e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(CORE)).then(() => self.skipWaiting()));
