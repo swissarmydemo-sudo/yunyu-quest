@@ -38,6 +38,8 @@ h1 small{color:var(--dim);font-weight:400;letter-spacing:0;font-size:12px;displa
 .lang-card:hover{transform:translateY(-3px);border-color:var(--accent)}
 .lang-card .big{font-size:38px;font-weight:800;margin-bottom:6px}
 .lang-card .sub{color:var(--dim);font-size:13px}
+.place-link{margin-top:10px;font-size:12.5px;color:var(--accent);cursor:pointer;opacity:.85;transition:.15s;white-space:nowrap}
+.place-link:hover{opacity:1;text-decoration:underline}
 .phase-block{margin-bottom:16px}
 .phase-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px}
 .phase-title{font-size:16px;font-weight:700}
@@ -263,12 +265,12 @@ html{color-scheme:light dark}
   </div>
   <div id="tab-home">
     <div id="view-lang">
-      <p style="color:var(--dim);margin-bottom:14px">选一门语言。每一关都「先学习当天课程 → 再闯关」，跟着 6 个月课程一天天推进。</p>
+      <p style="color:var(--dim);margin-bottom:14px">选一门语言，后面随时能换。每一关都是「先学当天课程 → 再闯关」，跟着 6 个月课程一天天推进。</p>
       <div class="lang-choice">
-        <div class="lang-card" data-lang="ja"><div class="big" style="color:var(--jp)">日本語</div><div class="sub">日语 · 6个月课程 · 一天一关</div></div>
-        <div class="lang-card" data-lang="ko"><div class="big" style="color:var(--ko)">한국어</div><div class="sub">韩语 · 6개월 코스</div></div>
-        <div class="lang-card" data-lang="fr"><div class="big" style="color:var(--fr)">Français</div><div class="sub">法语 · 6个月课程 · 一天一关</div></div>
-        <div class="lang-card" data-lang="es"><div class="big" style="color:var(--es)">Español</div><div class="sub">西班牙语 · 6个月课程 · 一天一关</div></div>
+        <div class="lang-card" data-lang="ja"><div class="big" style="color:var(--jp)">日本語</div><div class="sub">日语 · 6个月课程 · 一天一关</div><div class="place-link" data-place="ja">🎯 先测一下</div></div>
+        <div class="lang-card" data-lang="ko"><div class="big" style="color:var(--ko)">한국어</div><div class="sub">韩语 · 6개월 코스</div><div class="place-link" data-place="ko">🎯 先测一下</div></div>
+        <div class="lang-card" data-lang="fr"><div class="big" style="color:var(--fr)">Français</div><div class="sub">法语 · 6个月课程 · 一天一关</div><div class="place-link" data-place="fr">🎯 先测一下</div></div>
+        <div class="lang-card" data-lang="es"><div class="big" style="color:var(--es)">Español</div><div class="sub">西班牙语 · 6个月课程 · 一天一关</div><div class="place-link" data-place="es">🎯 先测一下</div></div>
       </div>
     </div>
     <div id="view-chain" class="hidden">
@@ -359,7 +361,7 @@ const CK = {"ja":{"name":"日本語","voice":"ja-JP","days":{"1":{"name":"平假
 
 /* ---------- 状态 ---------- */
 const SKEY="langquest_v3_course";
-function defaultState(){return{coins:0,total:0,streak:0,ja:{},ko:{},fr:{},es:{},wrong:{},star:{},cal:{},hist:{}}}
+function defaultState(){return{coins:0,total:0,streak:0,ja:{},ko:{},fr:{},es:{},wrong:{},star:{},cal:{},hist:{},place:{}}}
 let S=load();
 function load(){try{const r=JSON.parse(localStorage.getItem(SKEY));return r&&r.total!=null?r:defaultState()}catch(e){return defaultState()}}
 function save(){try{localStorage.setItem(SKEY,JSON.stringify(S))}catch(e){}cloudSave()}
@@ -390,9 +392,9 @@ function bindAuth(){
 function dt(lang){return S[lang]||(S[lang]={})}
 function passed(lang,d){return !!(dt(lang)[String(d)]&&dt(lang)[String(d)].pass)}
 function passedCount(lang){let c=0;for(let d=1;d<=MAXDAY;d++)if(passed(lang,d))c++;return c}
-function playable(lang,d){if(d<1)return false;return d===1||passed(lang,d-1)}
+function playable(lang,d){if(d<1)return false;if(S.place&&S.place[lang]&&d<=S.place[lang])return true;  /* 分级测试解锁的起点 */return d===1||passed(lang,d-1)}
 function hasContent(lang,d){const L=CK[lang];if(!L||!L.days)return false;const dd=L.days[String(d)];if(!dd)return false;return !!((dd.words&&dd.words.length)||(dd.quiz&&dd.quiz.length))}
-function firstPlayable(lang){for(let d=1;d<=MAXDAY;d++){if(playable(lang,d))return d}return 1}
+function firstPlayable(lang){const p=S.place&&S.place[lang];if(p&&playable(lang,p))return p;  /* 测出的起点优先 */for(let d=1;d<=MAXDAY;d++){if(playable(lang,d))return d}return 1}
 /* —— 记忆曲线复习：间隔 1/3/7/15/30 天，5 阶后永久巩固 —— */
 const RSTAGES=[1,3,7,15,30];const DAY=86400000;
 /* SM-2 自适应间隔重复（2026-11-28 升级：替代固定阶梯）
@@ -486,7 +488,7 @@ function fmtCoins(){$("coinsVal").textContent=S.coins}
 function renderBadge(){let lv=passedCount("ja")+passedCount("ko")+passedCount("fr")+passedCount("es");$("badgeLine").innerHTML=`<span class="badge-chip">💠 ${titleName()}</span><span class="badge-chip">共过 ${lv} 课</span><span>🔥 ${S.streak}</span>`}
 
 /* ---------- 视图 ---------- */
-function gotoLang(){$("view-lang").classList.remove("hidden");$("view-chain").classList.add("hidden");document.documentElement.style.setProperty("--accent","#5aa9e6");const LB={ja:"日语",ko:"韩语",fr:"法语",es:"西班牙语"};document.querySelectorAll(".lang-card").forEach(c=>{const lg=c.dataset.lang;let last=0;for(const k in CK[lg].days){const n=+k;if(n>last)last=n}const sub=c.querySelector(".sub");if(sub)sub.textContent=`${LB[lg]} · 已过 ${passedCount(lg)}/${last} 课`})}
+function gotoLang(){$("view-lang").classList.remove("hidden");$("view-chain").classList.add("hidden");document.documentElement.style.setProperty("--accent","#5aa9e6");const LB={ja:"日语",ko:"韩语",fr:"法语",es:"西班牙语"};document.querySelectorAll(".lang-card").forEach(c=>{const lg=c.dataset.lang;let last=0;for(const k in CK[lg].days){const n=+k;if(n>last)last=n}const sub=c.querySelector(".sub");if(sub)sub.textContent=`${LB[lg]} · 已过 ${passedCount(lg)}/${last} 课`+((S.place&&S.place[lg])?` · 起点第${S.place[lg]}课`:"")})}
 function applyLangTheme(lang){const LC={ja:"#e63946",ko:"#c1121f",fr:"#6f9a37",es:"#e07a1f"};const c=LC[lang]||"#5aa9e6";document.documentElement.style.setProperty("--accent",c);document.documentElement.style.setProperty("--langColor",c)}
 function gotoChain(){$("view-lang").classList.add("hidden");$("view-chain").classList.remove("hidden");if(VIEW.lang)applyLangTheme(VIEW.lang);renderChain()}
 function renderChain(){
@@ -512,6 +514,7 @@ function _renderChain(card){
   let lastDay=0;for(const k in lang.days){const n=+k;if(n>lastDay&&hasContent(VIEW.lang,n))lastDay=n}
   const done=passedCount(VIEW.lang),pct=lastDay?Math.round(done/lastDay*100):0;
   let next=0;for(let d=1;d<=lastDay;d++){if(playable(VIEW.lang,d)&&!passed(VIEW.lang,d)){next=d;break}}
+  if(S.place&&S.place[VIEW.lang]&&S.place[VIEW.lang]>next&&S.place[VIEW.lang]<=lastDay) next=S.place[VIEW.lang];  /* 测出的起点优先当'下一关' */
   const mas=masteredCount(VIEW.lang),due=dueLessons(VIEW.lang);
   const LCOL={ja:"var(--jp)",ko:"var(--ko)",fr:"var(--fr)",es:"var(--es)"}[VIEW.lang]||"var(--txt)";
   /* —— 英雄卡: 语言 + 进度条 + 数据徽章 —— */
@@ -837,8 +840,105 @@ function renderRewards(){const body=$("rewardsBody");body.innerHTML="";
   body.appendChild(el("div","study-note","🎯 = 正在冲刺的下一枚 · 过第 10/20/30… 课自动点亮",0));
 }
 
+/* ---------- 🎯 分级测试(2026-12-11 Emma 加): 10 题定位起点, 不用从第1课磨 ---------- */
+const PLACE_BANDS = [[5,20],[25,45],[50,75],[80,105],[110,190]];
+const PLACE_MAP = [[1,1],[3,10],[5,30],[7,60],[9,95],[10,130]];   // 答对题数→起点关卡
+function placeStart(correct){
+  let d=1;
+  for(const [need,day] of PLACE_MAP){ if(correct>=need) d=day; }
+  return d;
+}
+function lastDayOf(lang){let last=0;const L=CK[lang];if(!L||!L.days)return 0;for(const k in L.days){const n=+k;if(n>last)last=n}return last}
+function placeQuestions(lang){
+  const L=CK[lang]; if(!L||!L.days) return [];
+  const pool=[];
+  for(const k in L.days){
+    const d=+k, dd=L.days[k];
+    if(!dd||!dd.quiz) continue;
+    for(const q of dd.quiz){ if(q&&q[1]&&q[1].length>=2&&q[0]) pool.push({d,q}); }
+  }
+  if(!pool.length) return [];
+  const picked=[], used=new Set();
+  for(const [lo,hi] of PLACE_BANDS){
+    let cand=pool.filter(x=>x.d>=lo&&x.d<=hi&&!used.has(x.q[0]));
+    if(cand.length<2){ cand=pool.filter(x=>!used.has(x.q[0])); }
+    cand.sort(()=>Math.random()-0.5);
+    for(const x of cand.slice(0,2)){ picked.push(x); used.add(x.q[0]); }
+  }
+  return picked.slice(0,10);
+}
+function openPlacement(lang){
+  const qs=placeQuestions(lang);
+  if(!qs.length){ toast("本语言题库还没就绪","先按正常课程开始，之后再来测"); return; }
+  const LB={ja:"日语",ko:"韩语",fr:"法语",es:"西班牙语"};
+  let i=0, correct=0;
+  const ov=el("div","place-ov");
+  ov.style.cssText="position:fixed;inset:0;z-index:9999;background:rgba(6,10,20,.82);backdrop-filter:blur(6px);display:flex;align-items:center;justify-content:center;padding:18px";
+  const card=el("div","place-card");
+  card.style.cssText="width:100%;max-width:460px;background:var(--card);border:1.5px solid var(--line);border-radius:20px;padding:20px;color:var(--txt);box-shadow:0 20px 60px rgba(0,0,0,.5)";
+  ov.appendChild(card);
+  const close=()=>ov.remove();
+
+  function renderQ(){
+    const item=qs[i], q=item.q, prompt=q[0], opts=q[1], ans=q[2];
+    card.innerHTML="";
+    const top=el("div");
+    top.style.cssText="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px";
+    top.innerHTML=`<div style="font-weight:800">🎯 ${LB[lang]}水平测试</div><div style="color:var(--dim);font-size:13px">第 ${i+1}/${qs.length} 题 · 答对 ${correct}</div>`;
+    card.appendChild(top);
+    const bar=el("div"); bar.style.cssText="height:6px;background:var(--line);opacity:.45;border-radius:99px;overflow:hidden;margin-bottom:16px";
+    const fill=el("i"); fill.style.cssText=`display:block;height:100%;width:${i/qs.length*100}%;background:linear-gradient(90deg,var(--accent),var(--ok))`;
+    bar.appendChild(fill); card.appendChild(bar);
+    const p=el("div",null,prompt);
+    p.style.cssText="font-size:17px;font-weight:700;line-height:1.5;margin-bottom:14px";
+    card.appendChild(p);
+    opts.forEach((o,oi)=>{
+      const b=el("button",null,o);
+      b.style.cssText="display:block;width:100%;text-align:left;padding:13px 15px;margin-bottom:9px;border-radius:13px;border:1.5px solid var(--line);background:var(--bg);color:var(--txt);font-size:15px;cursor:pointer";
+      b.onclick=()=>{
+        card.querySelectorAll("button").forEach(x=>x.disabled=true);
+        if(oi===ans){ correct++; b.style.borderColor="var(--ok)"; b.style.background="rgba(46,196,182,.14)"; }
+        else { b.style.borderColor="var(--bad)"; b.style.background="rgba(239,71,111,.12)";
+               [...card.querySelectorAll("button")].forEach((x,xi)=>{ if(xi===ans){x.style.borderColor="var(--ok)"} }); }
+        setTimeout(()=>{ i++; if(i<qs.length) renderQ(); else renderResult(); }, 520);
+      };
+      card.appendChild(b);
+    });
+  }
+  function renderResult(){
+    const start=Math.min(placeStart(correct), Math.max(1,lastDayOf(lang)));
+    card.innerHTML="";
+    const h=el("div");
+    h.innerHTML=`<div style="font-size:15px;color:var(--dim);margin-bottom:6px">${LB[lang]} · 答对 ${correct}/${qs.length}</div>
+      <div style="font-size:26px;font-weight:800;margin-bottom:8px">建议从第 ${start} 关开始</div>
+      <div style="color:var(--dim);font-size:13.5px;line-height:1.6;margin-bottom:18px">
+      已经会的部分不用再磨。后面每关照常「先学当天课程 → 再闯关」，进度照样记在云端；随时可以回来重测。</div>`;
+    card.appendChild(h);
+    const btns=el("div"); btns.style.cssText="display:flex;gap:10px;flex-wrap:wrap";
+    const go=el("button",null,`从第 ${start} 关开始 →`);
+    go.style.cssText="flex:1;min-width:160px;padding:13px;border-radius:13px;border:0;background:linear-gradient(135deg,var(--accent),var(--ok));color:#05121a;font-weight:800;font-size:15px;cursor:pointer";
+    go.onclick=()=>{
+      S.place=S.place||{}; S.place[lang]=start; save();
+      close(); VIEW.lang=lang; gotoChain();
+      toast(`已解锁到第 ${start} 关`,"从入门到实战，主线照常推进");
+    };
+    const zero=el("button",null,"从第 1 关开始");
+    zero.style.cssText="flex:1;min-width:130px;padding:13px;border-radius:13px;border:1.5px solid var(--line);background:transparent;color:var(--txt);font-size:14px;cursor:pointer";
+    zero.onclick=()=>{ S.place=S.place||{}; S.place[lang]=1; save(); close(); VIEW.lang=lang; gotoChain(); };
+    btns.appendChild(go); btns.appendChild(zero); card.appendChild(btns);
+    const again=el("div"); again.style.cssText="margin-top:12px;text-align:center;color:var(--dim,#93a1bd);font-size:13px;cursor:pointer";
+    again.textContent="重测一次";
+    again.onclick=()=>{ correct=0;i=0;renderQ(); };
+    card.appendChild(again);
+  }
+  renderQ();
+  document.body.appendChild(ov);
+  ov.onclick=(e)=>{ if(e.target===ov) close(); };
+}
+
 /* ---------- 事件 ---------- */
 document.querySelectorAll(".lang-card").forEach(c=>c.onclick=()=>{VIEW.lang=c.dataset.lang;gotoChain()});
+document.querySelectorAll(".place-link").forEach(b=>b.onclick=(e)=>{e.stopPropagation();openPlacement(b.dataset.place)});
 $("backToLang").onclick=gotoLang;
 $("quitBtn").onclick=()=>{donePlay();renderChain()};
 document.querySelectorAll("#navTabs button").forEach(b=>b.onclick=()=>showTab(b.dataset.tab));
