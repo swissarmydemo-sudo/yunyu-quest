@@ -1,0 +1,547 @@
+{
+ "lang": "es",
+ "day": 150,
+ "level": "B1",
+ "cert": "DELE",
+ "range": "day121-150",
+ "vocab": [
+  [
+   "«limpiar» 的意思是？",
+   [
+    "收纳",
+    "晾晒",
+    "打扫",
+    "通风"
+   ],
+   2
+  ],
+  [
+   "«la fregona» 的意思是？",
+   [
+    "水桶",
+    "拖把",
+    "吸尘器",
+    "海绵"
+   ],
+   1
+  ],
+  [
+   "«planchar» 的意思是？",
+   [
+    "扫地",
+    "晾晒",
+    "整理",
+    "熨（衣服）"
+   ],
+   3
+  ],
+  [
+   "«la fuga» 的意思是？",
+   [
+    "门锁",
+    "水龙头",
+    "漏水",
+    "衣柜"
+   ],
+   2
+  ],
+  [
+   "«el grifo» 的意思是？",
+   [
+    "门锁",
+    "灰尘",
+    "垃圾桶",
+    "水龙头"
+   ],
+   3
+  ],
+  [
+   "«averiado» 的意思是？",
+   [
+    "出故障的",
+    "新的",
+    "修好的",
+    "打折的"
+   ],
+   0
+  ],
+  [
+   "«la queja» 的意思是？",
+   [
+    "付款",
+    "投诉",
+    "预约",
+    "道歉"
+   ],
+   1
+  ],
+  [
+   "«el vecindario» 的意思是？",
+   [
+    "演出",
+    "宠物",
+    "运动",
+    "邻里（街区）"
+   ],
+   3
+  ],
+  [
+   "«la mascota» 的意思是？",
+   [
+    "野生动物",
+    "宠物",
+    "昆虫",
+    "农场"
+   ],
+   1
+  ],
+  [
+   "«entrenar» 的意思是？",
+   [
+    "受伤",
+    "比赛",
+    "训练",
+    "休息"
+   ],
+   2
+  ],
+  [
+   "«el escenario» 的意思是？",
+   [
+    "票",
+    "舞台",
+    "观众",
+    "歌曲"
+   ],
+   1
+  ],
+  [
+   "«la trama» 的意思是？",
+   [
+    "字幕",
+    "演员",
+    "导演",
+    "剧情"
+   ],
+   3
+  ],
+  [
+   "«la cita» 的意思是？",
+   [
+    "电话",
+    "号码",
+    "留言",
+    "预约、约见"
+   ],
+   3
+  ],
+  [
+   "«colgar» 的意思是？",
+   [
+    "拨号",
+    "等待",
+    "接电话",
+    "挂（电话）"
+   ],
+   3
+  ],
+  [
+   "«devolver el dinero» 的意思是？",
+   [
+    "借钱",
+    "打折",
+    "退钱",
+    "付钱"
+   ],
+   2
+  ],
+  [
+   "«ahorrar» 的意思是？",
+   [
+    "借入",
+    "投资",
+    "花光",
+    "节省、存钱"
+   ],
+   3
+  ],
+  [
+   "«el pronóstico» 的意思是？",
+   [
+    "台风",
+    "预报",
+    "气温",
+    "季节"
+   ],
+   1
+  ],
+  [
+   "«la sequía» 的意思是？",
+   [
+    "湿度",
+    "风",
+    "暴风雨",
+    "干旱"
+   ],
+   3
+  ],
+  [
+   "«nublado» 的意思是？",
+   [
+    "干燥的",
+    "多云的",
+    "晴朗的",
+    "闷热的"
+   ],
+   1
+  ],
+  [
+   "«mojarse» 的意思是？",
+   [
+    "淋湿",
+    "晾干",
+    "结冰",
+    "擦干"
+   ],
+   0
+  ]
+ ],
+ "grammar": [
+  [
+   "Cuando llegamos, ya（　）empezado a llover.（我们到的时候已经开始下雨了）",
+   [
+    "habría",
+    "había",
+    "fue",
+    "ha"
+   ],
+   1
+  ],
+  [
+   "Nunca（　）visto una tormenta tan fuerte.（我从没见过这么强的暴风雨）",
+   [
+    "he",
+    "fue",
+    "había",
+    "habrá"
+   ],
+   2
+  ],
+  [
+   "Espero que（　）buen tiempo mañana.（希望明天天气好）",
+   [
+    "haga",
+    "hará",
+    "hizo",
+    "hace"
+   ],
+   0
+  ],
+  [
+   "Quizá（　）mañana.（也许明天下雨）",
+   [
+    "llovió",
+    "lloverá",
+    "llueve",
+    "llueva"
+   ],
+   3
+  ],
+  [
+   "Si（　）tiempo, iríamos al campo.（如果我有时间，我们就去乡下）",
+   [
+    "tendremos",
+    "tuvimos",
+    "tenemos",
+    "tuviéramos"
+   ],
+   3
+  ],
+  [
+   "Me gustaría que（　）conmigo.（我希望你跟我一起去）",
+   [
+    "vinieras",
+    "viniste",
+    "vienes",
+    "vendrás"
+   ],
+   0
+  ],
+  [
+   "El libro（　）te hablé ya salió.（我跟你说过的那本书已经出了）",
+   [
+    "del que",
+    "que",
+    "quien",
+    "cuyo"
+   ],
+   0
+  ],
+  [
+   "La casa（　）compraron es muy grande.（他们买的那房子很大）",
+   [
+    "donde",
+    "que",
+    "cuyo",
+    "quien"
+   ],
+   1
+  ],
+  [
+   "Se（　）mucho español en esta ciudad.（这城市说很多西班牙语——被动se）",
+   [
+    "hablando",
+    "habló",
+    "habla",
+    "hablan"
+   ],
+   2
+  ],
+  [
+   "La lavadora（　）por el técnico.（洗衣机被技术员修好了）",
+   [
+    "fue reparada",
+    "reparó",
+    "se reparó",
+    "repara"
+   ],
+   0
+  ],
+  [
+   "Aunque（　）, saldremos igual.（即使下雨我们也出去）",
+   [
+    "llueva",
+    "lloverá",
+    "llovió",
+    "llueve"
+   ],
+   0
+  ],
+  [
+   "Antes de salir,（　）la puerta.（出门前把门锁好——命令式）",
+   [
+    "cerrarás",
+    "cierras",
+    "cerraste",
+    "cierra"
+   ],
+   3
+  ],
+  [
+   "No（　）tan rápido, por favor.（请别走那么快——命令式否定）",
+   [
+    "irás",
+    "vas",
+    "fuiste",
+    "vayas"
+   ],
+   3
+  ],
+  [
+   "Cuando（　）a casa, te llamo.（等我到家就给你打电话）",
+   [
+    "llegue",
+    "llegué",
+    "llegaré",
+    "llego"
+   ],
+   0
+  ],
+  [
+   "Ojalá（　）sol mañana.（希望明天出太阳）",
+   [
+    "hizo",
+    "hace",
+    "hará",
+    "haga"
+   ],
+   3
+  ]
+ ],
+ "reading": [
+  {
+   "title": "El tiempo de mañana",
+   "text": "Mañana por la mañana el tiempo estará soleado, pero a partir de la tarde empezará a llover. La temperatura será cinco grados más baja que hoy. Debido al viento fuerte, se recomienda no ir a la playa. No olvide el paraguas si sale de casa.",
+   "questions": [
+    [
+     "¿Qué tiempo hará mañana por la tarde?",
+     [
+      "No se sabe",
+      "Lloverá",
+      "Nevará",
+      "Hará sol"
+     ],
+     1
+    ],
+    [
+     "¿Cómo será la temperatura respecto a hoy?",
+     [
+      "No se sabe",
+      "Cinco grados más baja",
+      "Cinco grados más alta",
+      "Igual"
+     ],
+     1
+    ],
+    [
+     "¿Qué recomienda este texto?",
+     [
+      "Ir a la playa",
+      "Quedarse en casa todo el día",
+      "Salir sin paraguas",
+      "No ir a la playa y llevar paraguas"
+     ],
+     3
+    ]
+   ]
+  },
+  {
+   "title": "Un día en la oficina",
+   "text": "Pablo llega a la oficina a las ocho. Primero revisa sus correos y luego prepara los documentos para la reunión. Durante la reunión, su jefe dijo que este proyecto era muy interesante. Por la tarde, Pablo fue a ver a un cliente para presentar el nuevo producto, y el cliente pareció muy satisfecho.",
+   "questions": [
+    [
+     "¿Qué hace Pablo al llegar a la oficina?",
+     [
+      "Toma un café",
+      "Se va a casa",
+      "Hace una reunión",
+      "Revisa sus correos"
+     ],
+     3
+    ],
+    [
+     "¿Qué dijo el jefe en la reunión?",
+     [
+      "Que quería cancelar la reunión",
+      "Que faltaban documentos",
+      "Que el proyecto era muy interesante",
+      "Que había que empezar de nuevo"
+     ],
+     2
+    ],
+    [
+     "¿Qué hizo Pablo por la tarde?",
+     [
+      "Hizo una reunión",
+      "Fue a ver a un cliente para presentar un producto",
+      "Se fue a casa",
+      "Descansó"
+     ],
+     1
+    ]
+   ]
+  }
+ ],
+ "listening": [
+  [
+   "Mañana hará buen tiempo.",
+   "¿Qué significa esta frase?",
+   [
+    "明天有台风",
+    "明天下雨",
+    "明天下雪",
+    "明天天气好"
+   ],
+   3
+  ],
+  [
+   "No olvides el paraguas.",
+   "¿Qué significa esta frase?",
+   [
+    "别忘了伞",
+    "请把伞收起来",
+    "伞坏了",
+    "伞在这里"
+   ],
+   0
+  ],
+  [
+   "La reunión empieza a las tres.",
+   "¿Qué significa esta frase?",
+   [
+    "会议三点结束",
+    "会议改到三点",
+    "会议三点开始",
+    "会议取消了"
+   ],
+   2
+  ],
+  [
+   "Un momento, por favor.",
+   "¿Qué significa esta frase?",
+   [
+    "请马上进来",
+    "请稍等",
+    "请再说一次",
+    "请回去吧"
+   ],
+   1
+  ],
+  [
+   "Ya he preparado los documentos.",
+   "¿Qué significa esta frase?",
+   [
+    "我已经准备好了文件",
+    "文件还没准备",
+    "文件丢了",
+    "文件在会议室"
+   ],
+   0
+  ],
+  [
+   "Por el viento, los trenes están parados.",
+   "¿Qué significa esta frase?",
+   [
+    "列车晚点五分钟",
+    "风已经停了",
+    "因为大风列车停运了",
+    "列车正常运行"
+   ],
+   2
+  ],
+  [
+   "He comido demasiado y me duele el estómago.",
+   "¿Qué significa esta frase?",
+   [
+    "想吃点东西",
+    "肚子不疼",
+    "吃太多肚子疼",
+    "没吃饭肚子饿"
+   ],
+   2
+  ],
+  [
+   "Quizá no venga.",
+   "¿Qué significa esta frase?",
+   [
+    "他也许不来",
+    "他一定来",
+    "他确定不来",
+    "他已经来了"
+   ],
+   0
+  ],
+  [
+   "¿Puedo abrir la ventana?",
+   "¿Qué significa esta frase?",
+   [
+    "我可以开窗吗",
+    "窗户坏了吗",
+    "我可以关窗吗",
+    "要开窗吗"
+   ],
+   0
+  ],
+  [
+   "Pruébate estos zapatos, por favor.",
+   "¿Qué significa esta frase?",
+   [
+    "请试穿这双鞋",
+    "请脱下这双鞋",
+    "请洗这双鞋",
+    "请买这双鞋"
+   ],
+   0
+  ]
+ ]
+}
