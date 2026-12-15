@@ -1,0 +1,547 @@
+{
+ "lang": "fr",
+ "day": 150,
+ "level": "B1",
+ "cert": "DELF",
+ "range": "day121-150",
+ "vocab": [
+  [
+   "« le ménage » 的意思是？",
+   [
+    "门锁",
+    "打扫（家务）",
+    "垃圾",
+    "灰尘"
+   ],
+   1
+  ],
+  [
+   "« la serpillière » 的意思是？",
+   [
+    "吸尘器",
+    "水桶",
+    "拖把",
+    "海绵"
+   ],
+   2
+  ],
+  [
+   "« repasser » 的意思是？",
+   [
+    "整理",
+    "扫地",
+    "晾晒",
+    "熨（衣服）"
+   ],
+   3
+  ],
+  [
+   "« la fuite » 的意思是？",
+   [
+    "水龙头",
+    "门锁",
+    "橱柜",
+    "漏水"
+   ],
+   3
+  ],
+  [
+   "« le robinet » 的意思是？",
+   [
+    "灰尘",
+    "垃圾桶",
+    "水龙头",
+    "门锁"
+   ],
+   2
+  ],
+  [
+   "« en panne » 的意思是？",
+   [
+    "打折",
+    "修好了",
+    "出故障",
+    "出发"
+   ],
+   2
+  ],
+  [
+   "« la plainte » 的意思是？",
+   [
+    "预约",
+    "投诉",
+    "道歉",
+    "付款"
+   ],
+   1
+  ],
+  [
+   "« le voisinage » 的意思是？",
+   [
+    "演出",
+    "邻里（周围的人）",
+    "运动",
+    "宠物"
+   ],
+   1
+  ],
+  [
+   "« un animal de compagnie » 的意思是？",
+   [
+    "农场",
+    "宠物",
+    "野生动物",
+    "昆虫"
+   ],
+   1
+  ],
+  [
+   "« s'entraîner » 的意思是？",
+   [
+    "训练",
+    "休息",
+    "受伤",
+    "比赛"
+   ],
+   0
+  ],
+  [
+   "« la scène » 的意思是？",
+   [
+    "舞台",
+    "观众",
+    "歌曲",
+    "票"
+   ],
+   0
+  ],
+  [
+   "« l'intrigue » 的意思是？",
+   [
+    "演员",
+    "剧情",
+    "导演",
+    "字幕"
+   ],
+   1
+  ],
+  [
+   "« le rendez-vous » 的意思是？",
+   [
+    "电话",
+    "预约、约会",
+    "留言",
+    "号码"
+   ],
+   1
+  ],
+  [
+   "« raccrocher » 的意思是？",
+   [
+    "接电话",
+    "等待",
+    "挂电话",
+    "拨号"
+   ],
+   2
+  ],
+  [
+   "« rembourser » 的意思是？",
+   [
+    "退款、偿还",
+    "付款",
+    "借出",
+    "打折"
+   ],
+   0
+  ],
+  [
+   "« économiser » 的意思是？",
+   [
+    "花光",
+    "节省、存钱",
+    "投资",
+    "借钱"
+   ],
+   1
+  ],
+  [
+   "« la météo » 的意思是？",
+   [
+    "天气预报",
+    "台风",
+    "气温",
+    "季节"
+   ],
+   0
+  ],
+  [
+   "« la sécheresse » 的意思是？",
+   [
+    "干旱",
+    "雷雨",
+    "湿度",
+    "风"
+   ],
+   0
+  ],
+  [
+   "« nuageux » 的意思是？",
+   [
+    "晴朗的",
+    "多云的",
+    "闷热的",
+    "干燥的"
+   ],
+   1
+  ],
+  [
+   "« se mouiller » 的意思是？",
+   [
+    "擦干",
+    "淋湿",
+    "晾干",
+    "结冰"
+   ],
+   1
+  ]
+ ],
+ "grammar": [
+  [
+   "Je voudrais que tu（　）plus tôt.（我希望你早点来）",
+   [
+    "viendras",
+    "viens",
+    "es venu",
+    "viennes"
+   ],
+   3
+  ],
+  [
+   "Il faut que nous（　）ce travail ce soir.（我们今晚必须完成这工作）",
+   [
+    "finissions",
+    "avons fini",
+    "finirons",
+    "finissons"
+   ],
+   0
+  ],
+  [
+   "Bien qu'il（　）fatigué, il continue.（虽然累，他还是继续）",
+   [
+    "est",
+    "sera",
+    "soit",
+    "était"
+   ],
+   2
+  ],
+  [
+   "Je cherche un appartement（　）est près du métro.（我找一套靠近地铁的公寓）",
+   [
+    "qui",
+    "où",
+    "que",
+    "dont"
+   ],
+   0
+  ],
+  [
+   "Le livre（　）je t'ai parlé est sorti.（我跟你说过的那本书出版了）",
+   [
+    "que",
+    "qui",
+    "dont",
+    "où"
+   ],
+   2
+  ],
+  [
+   "Ce projet a（　）par une petite équipe.（这个项目由一个小团队完成）",
+   [
+    "été réalisé",
+    "être réalisé",
+    "réalisé",
+    "réalise"
+   ],
+   0
+  ],
+  [
+   "J'（　）ai assez de ces tâches ménagères.（我受够这些家务了）",
+   [
+    "la",
+    "le",
+    "en",
+    "y"
+   ],
+   2
+  ],
+  [
+   "Je m'（　）mets tout de suite.（我马上就去做）",
+   [
+    "en",
+    "lui",
+    "y",
+    "le"
+   ],
+   2
+  ],
+  [
+   "Si j'avais le temps, je（　）avec toi.（如果我有时间，我就跟你去）",
+   [
+    "viendrais",
+    "suis venu",
+    "venais",
+    "viendrai"
+   ],
+   0
+  ],
+  [
+   "Demain, nous（　）à la plage.（明天我们去海滩）",
+   [
+    "irons",
+    "irions",
+    "allons",
+    "sommes allés"
+   ],
+   0
+  ],
+  [
+   "Il pleut,（　）je prends un parapluie.（下雨了，所以我带伞）",
+   [
+    "mais",
+    "or",
+    "donc",
+    "ni"
+   ],
+   2
+  ],
+  [
+   "C'est la ville（　）je suis né.（这是我出生的城市）",
+   [
+    "qui",
+    "où",
+    "que",
+    "dont"
+   ],
+   1
+  ],
+  [
+   "Elle m'a dit qu'elle（　）malade.（她跟我说她病了）",
+   [
+    "est",
+    "sera",
+    "soit",
+    "était"
+   ],
+   3
+  ],
+  [
+   "Je prends un parapluie pour que mes affaires ne（　）pas mouillées.（我带伞是为了东西不被淋湿）",
+   [
+    "seront",
+    "sont",
+    "étaient",
+    "soient"
+   ],
+   3
+  ],
+  [
+   "Ce sont les amis avec（　）je travaille.（这些是和我一起工作的朋友）",
+   [
+    "que",
+    "qui",
+    "dont",
+    "lesquels"
+   ],
+   1
+  ]
+ ],
+ "reading": [
+  {
+   "title": "La météo de demain",
+   "text": "Demain matin, le temps sera ensoleillé, mais il commencera à pleuvoir à partir de l'après-midi. La température sera de cinq degrés inférieure à celle d'aujourd'hui. À cause du vent fort, il est conseillé de ne pas aller à la mer. N'oubliez pas votre parapluie si vous sortez.",
+   "questions": [
+    [
+     "Quel temps fera-t-il demain après-midi ?",
+     [
+      "Il pleuvra",
+      "On ne sait pas",
+      "Il neigera",
+      "Il fera beau"
+     ],
+     0
+    ],
+    [
+     "Comment sera la température par rapport à aujourd'hui ?",
+     [
+      "Cinq degrés plus basse",
+      "La même",
+      "On ne sait pas",
+      "Cinq degrés plus haute"
+     ],
+     0
+    ],
+    [
+     "Que conseille ce texte ?",
+     [
+      "De ne pas aller à la mer et de prendre un parapluie",
+      "De rester au lit",
+      "D'aller à la mer",
+      "De sortir sans parapluie"
+     ],
+     0
+    ]
+   ]
+  },
+  {
+   "title": "Une journée au bureau",
+   "text": "Paul arrive au bureau à huit heures. Il vérifie d'abord ses mails, puis il prépare les documents pour la réunion. Pendant la réunion, son chef a dit que ce projet était très intéressant. L'après-midi, Paul est allé chez un client pour présenter le nouveau produit, et le client a semblé satisfait.",
+   "questions": [
+    [
+     "Que fait Paul en arrivant au bureau ?",
+     [
+      "Il rentre chez lui",
+      "Il boit un café",
+      "Il vérifie ses mails",
+      "Il fait une réunion"
+     ],
+     2
+    ],
+    [
+     "Qu'a dit le chef pendant la réunion ?",
+     [
+      "Qu'il manquait des documents",
+      "Qu'il fallait recommencer",
+      "Que le projet était très intéressant",
+      "Qu'il voulait arrêter la réunion"
+     ],
+     2
+    ],
+    [
+     "Qu'a fait Paul l'après-midi ?",
+     [
+      "Il est allé chez un client présenter un produit",
+      "Il a fait une réunion",
+      "Il s'est reposé",
+      "Il est rentré chez lui"
+     ],
+     0
+    ]
+   ]
+  }
+ ],
+ "listening": [
+  [
+   "Demain, il fera beau.",
+   "这句话的意思是？",
+   [
+    "明天天气好",
+    "明天下雪",
+    "明天下雨",
+    "明天有台风"
+   ],
+   0
+  ],
+  [
+   "N'oublie pas ton parapluie.",
+   "这句话的意思是？",
+   [
+    "伞坏了",
+    "别忘了你的伞",
+    "请把伞收起来",
+    "伞在这里"
+   ],
+   1
+  ],
+  [
+   "La réunion commence à trois heures.",
+   "这句话的意思是？",
+   [
+    "会议三点开始",
+    "会议三点结束",
+    "会议改到三点",
+    "会议取消了"
+   ],
+   0
+  ],
+  [
+   "Un instant, s'il vous plaît.",
+   "这句话的意思是？",
+   [
+    "请马上进来",
+    "请稍等",
+    "请回去吧",
+    "请再说一次"
+   ],
+   1
+  ],
+  [
+   "J'ai déjà préparé les documents.",
+   "这句话的意思是？",
+   [
+    "我已经准备好了文件",
+    "文件在会议室",
+    "文件还没准备",
+    "文件丢了"
+   ],
+   0
+  ],
+  [
+   "À cause du vent, les trains sont arrêtés.",
+   "这句话的意思是？",
+   [
+    "风已经停了",
+    "列车晚点五分钟",
+    "列车正常运行",
+    "因为大风列车停运了"
+   ],
+   3
+  ],
+  [
+   "J'ai trop mangé, j'ai mal au ventre.",
+   "这句话的意思是？",
+   [
+    "想吃点东西",
+    "肚子不疼",
+    "吃太多肚子疼",
+    "没吃饭肚子饿"
+   ],
+   2
+  ],
+  [
+   "Il ne viendra peut-être pas.",
+   "这句话的意思是？",
+   [
+    "他一定来",
+    "他已经来了",
+    "他确定不来",
+    "他也许不来"
+   ],
+   3
+  ],
+  [
+   "Est-ce que je peux ouvrir la fenêtre ?",
+   "这句话的意思是？",
+   [
+    "我可以开窗吗",
+    "窗户坏了吗",
+    "我可以关窗吗",
+    "要开窗吗"
+   ],
+   0
+  ],
+  [
+   "Essayez ces chaussures, s'il vous plaît.",
+   "这句话的意思是？",
+   [
+    "请买这双鞋",
+    "请试穿这双鞋",
+    "请脱下这双鞋",
+    "请洗这双鞋"
+   ],
+   1
+  ]
+ ]
+}
