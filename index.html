@@ -4,6 +4,8 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>语之境界 · 先学后闯 · 日/韩/法/西语</title>
+<script>/* 主题尽早生效(防闪) · 2026-12-19 */
+(function(){try{var s=localStorage.getItem('siteTheme');var dark=(s==='dark')||((!s||s==='system')&&window.matchMedia('(prefers-color-scheme: dark)').matches);document.documentElement.dataset.theme=dark?'dark':'light';}catch(e){}})();</script>
 <!-- ================================================
      yunyu-quest · 语之境界 v2.5.4 (2026-11-29)
      功能: 四语闯关(日/韩/法/西) · 注册登录+Supabase云端进度 · 里程碑奖励 · 艾宾浩斯记忆曲线复习
@@ -333,6 +335,7 @@ html{color-scheme:light dark}
     <div class="card">
       <h2 style="margin-bottom:4px">📜 版本历史</h2>
       <div class="vlog">
+        <div class="vrow"><div class="vbadge">v2.6.1</div><div class="vdate">12-19</div><div class="vtxt"><b>主题跟随系统修复</b><br>选了「跟随系统」后系统换深浅色不再跟着变（旧代码只判 localStorage 为空，存了 system 就当锁定）· 补 addListener 兜底 / 回前台补查 / head 内先定主题防闪</div></div>
         <div class="vrow"><div class="vbadge">v2.6.0</div><div class="vdate">12-19</div><div class="vtxt"><b>电脑版适配</b><br>≥1180px：左侧竖排导航（闯关/进度/奖励/词汇/设置）+ 右侧宽主区（1040px）；手机与平板保持原单列</div></div>
         <div class="vrow"><div class="vbadge">v2.5.4</div><div class="vdate">11-29</div><div class="vtxt"><b>关卡打不开(白屏)修复</b><br>openLevel 里误用未初始化的 PLAY.lang 取课名/考级 → 一点关卡就抛错白屏 → 改用 VIEW.lang, 并给关卡加载加兜底提示</div></div>
         <div class="vrow"><div class="vbadge">v2.5.3</div><div class="vdate">11-29</div><div class="vtxt"><b>关卡页白屏修复</b><br>复习队列排序遇到异常键会抛错导致整页空白 → 加健壮性 + 出错时显示原因并提供「强制更新内容」按钮</div></div>
@@ -983,38 +986,49 @@ document.addEventListener("DOMContentLoaded",init);
 </script>
 
 <script>
-/* 自适应主题: 跟随系统 / 浅色 / 深色 (2026-11-11 Frank) */
+/* 自适应主题 v2: 跟随系统 / 浅色 / 深色
+   (2026-11-11 立; 2026-12-19 修: 选了「跟随系统」后仍不跟系统自动走 —— 旧代码只判 !saved(), 存了 'system' 就当锁定) */
 (function(){
   var key='siteTheme';
   function cur(){return document.documentElement.dataset.theme||''}
+  function saved(){try{return localStorage.getItem(key)||''}catch(e){return ''}}
+  function mq(){try{return window.matchMedia('(prefers-color-scheme: dark)')}catch(e){return null}}
+  function sysDark(){var m=mq();return m?!!m.matches:false}
+  function resolve(){var s=saved();if(!s||s==='system')return sysDark()?'dark':'light';return s}
   function apply(t){document.documentElement.dataset.theme=t;
     var m=document.querySelector('meta[name=theme-color]');
-    if(m)m.content=(t==='light')?'#f3f5fb':(t==='dark'?'#0d1020':'#0d1020');
+    if(m)m.content=(t==='light')?'#f3f5fb':'#0a0d1f';
   }
-  function saved(){try{return localStorage.getItem(key)||''}catch(e){return ''}}
-  function sysDark(){try{return matchMedia('(prefers-color-scheme: dark)').matches}catch(e){return false}}
-  function resolve(){var s=saved();if(!s)return sysDark()?'dark':'light';return s}
-  apply(resolve());
-  try{matchMedia('(prefers-color-scheme: dark)').addEventListener('change',function(){if(!saved())apply(sysDark()?'dark':'light');});}catch(e){}
-  var order=['system','light','dark'];
-  var btn=document.getElementById('themeBtn'); var created=false;
-  if(!btn){btn=document.createElement('button');created=true;btn.id='themeBtn';btn.style.cssText='position:fixed;z-index:99;right:12px;top:60px;width:36px;height:36px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--txt);font-size:16px;cursor:pointer;box-shadow:0 6px 16px rgba(0,0,0,.25)';}
-  btn.title='主题: 跟随系统'; btn.textContent='🌓';
   function visOf(m){return m==='system'?(sysDark()?'dark':'light'):m}
-  function setMode(m){try{localStorage.setItem(key,m)}catch(e){}
-    apply(visOf(m));
+  var btn=null;
+  function paint(m){if(!btn)return;
     btn.textContent=(m==='system')?'🌓':(m==='light'?'☀️':'🌙');
     btn.title='主题: '+({system:'跟随系统',light:'浅色',dark:'深色'})[m];
+    btn.setAttribute('aria-label',btn.title);
   }
+  function setMode(m){try{localStorage.setItem(key,m)}catch(e){}
+    apply(visOf(m)); paint(m);
+  }
+  function followSystem(){var s=saved(); if(!s||s==='system'){apply(sysDark()?'dark':'light');}}
+  apply(resolve());
+  var m=mq();
+  if(m){ if(m.addEventListener)m.addEventListener('change',followSystem);
+         else if(m.addListener)m.addListener(followSystem); }
+  document.addEventListener('visibilitychange',function(){if(!document.hidden)followSystem();});
+  window.addEventListener('pageshow',followSystem);
+
+  var order=['system','light','dark'];
+  btn=document.getElementById('themeBtn'); var created=false;
+  if(!btn){btn=document.createElement('button');created=true;btn.id='themeBtn';btn.style.cssText='position:fixed;z-index:99;right:12px;top:60px;width:36px;height:36px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--txt);font-size:16px;cursor:pointer;box-shadow:0 6px 16px rgba(0,0,0,.25)';}
+  paint(saved()||'system');
   btn.onclick=function(){
-    var modes=['system','light','dark'];
-    var start=modes.indexOf(saved()||'system'); if(start<0)start=0;
+    var curM=saved()||'system';
+    var start=order.indexOf(curM); if(start<0)start=0;
     var prevVis=document.documentElement.dataset.theme;
-    for(var k=1;k<=modes.length;k++){var m=modes[(start+k)%modes.length];if(visOf(m)!==prevVis){setMode(m);return;}}
-    setMode(modes[(start+1)%modes.length]);
+    for(var k=1;k<=order.length;k++){var nm=order[(start+k)%order.length];if(visOf(nm)!==prevVis){setMode(nm);return;}}
+    setMode(order[(start+1)%order.length]);
   };
-  document.addEventListener('DOMContentLoaded',function(){if(created)document.body.appendChild(btn);
-    var s=saved();btn.textContent=(s==='light')?'☀️':(s==='dark'?'🌙':'🌓');});
+  document.addEventListener('DOMContentLoaded',function(){if(created)document.body.appendChild(btn);paint(saved()||'system');});
   window.__themeCurrent=cur;
 })();
 </script>
