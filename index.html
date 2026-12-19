@@ -235,6 +235,17 @@ h1 small{opacity:.85}
 .md.got{opacity:1;border:1px solid var(--gold);background:rgba(255,194,75,.12);box-shadow:0 0 10px rgba(255,194,75,.18)}
 .md.next{opacity:1;border-color:var(--accent);animation:rvpulse 2s infinite}
 @media(max-width:430px){.tiles{grid-template-columns:repeat(2,1fr)}.tile .tv{font-size:18px}.lp-name{width:56px}}
+
+.hero-pct{display:flex;align-items:center;gap:9px;font-size:22px;font-weight:800;color:var(--ok);font-variant-numeric:tabular-nums;letter-spacing:-.02em}
+.ring{width:46px;height:46px;flex:none;transform:rotate(-90deg)}
+.ring circle{fill:none;stroke-width:4;stroke-linecap:round}
+.ring-bg{stroke:var(--line)}
+.ring-fg{stroke:var(--ok);transition:stroke-dasharray .7s cubic-bezier(.4,0,.2,1);filter:drop-shadow(0 0 4px oklch(.72 .11 165/.5))}
+@keyframes lvPulse{0%,100%{box-shadow:0 0 0 0 oklch(.80 .13 72/.42)}50%{box-shadow:0 0 0 6px oklch(.80 .13 72/0)}}
+.lv.lvl-cur{animation:lvPulse 2.2s ease-in-out infinite}
+@keyframes cardIn{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.card{animation:cardIn .34s ease-out both}
+@media (prefers-reduced-motion: reduce){*{animation:none!important;transition:none!important}}
 </style>
 <style id="adaptive-theme">
 html{color-scheme:light dark}
@@ -528,7 +539,7 @@ function _renderChain(card){
   const LCOL={ja:"var(--jp)",ko:"var(--ko)",fr:"var(--fr)",es:"var(--es)"}[VIEW.lang]||"var(--txt)";
   /* —— 英雄卡: 语言 + 进度条 + 数据徽章 —— */
   const hero=el("div","hero");
-  hero.innerHTML=`<div class="hero-top"><div><div class="hn" style="color:${LCOL}">${lang.name}</div><div class="hs">${next?`下一关 · 第${next}课 · ${levelOf(VIEW.lang,next)?levelOf(VIEW.lang,next)+" · ":""}${phaseOf(next).name}`:"全部课程已通关 🎉"}</div></div><div class="hero-pct">${pct}<small>%</small></div></div><div class="pbar"><i style="width:${pct}%"></i></div><div class="chips"><span class="chip">已过 <b>${done}</b>/${lastDay}</span>${certOf(VIEW.lang,next)?`<span class="chip">🎓 <b>${certOf(VIEW.lang,next)} ${levelOf(VIEW.lang,next)}</b></span>`:""}<span class="chip">🔥 连击 <b>${S.streak||0}</b></span><span class="chip">🪙 <b>${S.coins||0}</b></span><span class="chip">🏆 已熟 <b>${mas}</b></span>${due.length?`<span class="chip chip-gold">🔁 待复习 <b>${due.length}</b></span>`:""}</div>`;
+  hero.innerHTML=`<div class="hero-top"><div><div class="hn" style="color:${LCOL}">${lang.name}</div><div class="hs">${next?`下一关 · 第${next}课 · ${levelOf(VIEW.lang,next)?levelOf(VIEW.lang,next)+" · ":""}${phaseOf(next).name}`:"全部课程已通关 🎉"}</div></div><div class="hero-pct"><svg class="ring" viewBox="0 0 44 44" aria-hidden="true"><circle class="ring-bg" cx="22" cy="22" r="19"></circle><circle class="ring-fg" cx="22" cy="22" r="19" style="stroke-dasharray:${(pct*1.194).toFixed(1)} 119.4"></circle></svg><span>${pct}<small>%</small></span></div></div><div class="pbar"><i style="width:${pct}%"></i></div><div class="chips"><span class="chip">已过 <b>${done}</b>/${lastDay}</span>${certOf(VIEW.lang,next)?`<span class="chip">🎓 <b>${certOf(VIEW.lang,next)} ${levelOf(VIEW.lang,next)}</b></span>`:""}<span class="chip">🔥 连击 <b>${S.streak||0}</b></span><span class="chip">🪙 <b>${S.coins||0}</b></span><span class="chip">🏆 已熟 <b>${mas}</b></span>${due.length?`<span class="chip chip-gold">🔁 待复习 <b>${due.length}</b></span>`:""}</div>`;
   card.appendChild(hero);
   /* —— 🔁 复习置顶(硬闸门) —— */
   if(due.length){
