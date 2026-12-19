@@ -177,12 +177,13 @@ h1 small{opacity:.85}
 .hero-top{display:flex;justify-content:space-between;align-items:flex-start}
 .hn{font-size:26px;font-weight:800;letter-spacing:1px;line-height:1.2}
 .hs{font-size:12px;color:var(--dim);margin-top:4px}
-.hero-pct{font-size:26px;font-weight:800;color:var(--ok)}
+.hero-pct{font-size:26px;font-weight:800;color:var(--ok);font-variant-numeric:tabular-nums;letter-spacing:-.02em}
 .hero-pct small{font-size:13px;color:var(--dim)}
-.pbar{height:8px;border-radius:6px;background:var(--s12);overflow:hidden;margin:12px 0}
-.pbar i{display:block;height:100%;border-radius:6px;background:linear-gradient(90deg,var(--ok),#8be8d8)}
+.pbar{height:8px;border-radius:999px;background:var(--s12);overflow:hidden;margin:14px 0 12px;box-shadow:inset 0 1px 2px oklch(.1 0 0/.25)}
+.pbar i{display:block;height:100%;border-radius:999px;background:linear-gradient(90deg,var(--ok),oklch(.86 .09 168));transition:width .5s cubic-bezier(.4,0,.2,1);box-shadow:0 0 10px oklch(.72 .11 165/.45)}
 .chips{display:flex;flex-wrap:wrap;gap:8px}
-.chip{font-size:12px;color:var(--dim);border:1px solid var(--line);border-radius:999px;padding:4px 11px;background:var(--s13)}
+.chip{font-size:12px;color:var(--dim);border:1px solid var(--line);border-radius:999px;padding:4px 11px;background:var(--s13);transition:border-color .16s,color .16s}
+.chip:hover{border-color:var(--line2,var(--line));color:var(--txt)}
 .chip b{color:var(--txt)}
 .chip-gold{border-color:rgba(255,194,75,.55);color:var(--gold);background:rgba(255,194,75,.10)}
 .chip-gold b{color:var(--gold)}
