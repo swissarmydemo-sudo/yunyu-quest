@@ -265,6 +265,19 @@ html{color-scheme:light dark}
 [data-theme="light"] .tts-btn{background:rgba(47,127,224,.07)!important;border-color:rgba(47,127,224,.28)!important}
 [data-theme="light"] .study-sec{color:#b8761f!important;border-left-color:#d8892a!important}
 </style>
+<style id="desktop-adapt">
+/* 电脑版适配 (2026-12-19): ≥1180px 左栏竖排导航 + 右侧宽主区；窄屏完全不变 */
+@media (min-width:1180px){
+  .wrap{max-width:1300px;display:grid;grid-template-columns:190px minmax(0,1040px);column-gap:26px;align-items:start;padding:22px 26px 80px}
+  .topbar{grid-column:1/-1;margin-bottom:16px}
+  .nav-tab{grid-column:1;grid-row:2;flex-direction:column;gap:6px;position:sticky;top:14px;margin-bottom:0}
+  .nav-tab button{flex:none;text-align:left;padding:12px 13px;font-size:14px}
+  #tab-home,#tab-stats,#tab-rewards,#tab-vocab,#tab-reset{grid-column:2;grid-row:2;min-width:0}
+  .footer-note{grid-column:1/-1;grid-row:3;margin-top:18px;text-align:left}
+  /* 打卡日历在宽屏会被自动列拉伸成稀疏点阵 → 固定 13px 列宽 */
+  .cal{grid-template-columns:repeat(18,13px);justify-content:start}
+}
+</style>
 </head>
 <body>
 <div class="wrap">
@@ -320,6 +333,7 @@ html{color-scheme:light dark}
     <div class="card">
       <h2 style="margin-bottom:4px">📜 版本历史</h2>
       <div class="vlog">
+        <div class="vrow"><div class="vbadge">v2.6.0</div><div class="vdate">12-19</div><div class="vtxt"><b>电脑版适配</b><br>≥1180px：左侧竖排导航（闯关/进度/奖励/词汇/设置）+ 右侧宽主区（1040px）；手机与平板保持原单列</div></div>
         <div class="vrow"><div class="vbadge">v2.5.4</div><div class="vdate">11-29</div><div class="vtxt"><b>关卡打不开(白屏)修复</b><br>openLevel 里误用未初始化的 PLAY.lang 取课名/考级 → 一点关卡就抛错白屏 → 改用 VIEW.lang, 并给关卡加载加兜底提示</div></div>
         <div class="vrow"><div class="vbadge">v2.5.3</div><div class="vdate">11-29</div><div class="vtxt"><b>关卡页白屏修复</b><br>复习队列排序遇到异常键会抛错导致整页空白 → 加健壮性 + 出错时显示原因并提供「强制更新内容」按钮</div></div>
         <div class="vrow"><div class="vbadge">v2.5.2</div><div class="vdate">11-29</div><div class="vtxt"><b>修选择题干扰项</b><br>反向出题(看中文选外语)时干扰项误取中文释义, 变成"3个中文+1个外语"一眼看穿 → 改为同语言干扰项; 答错时正确项高亮同步修正</div></div>
