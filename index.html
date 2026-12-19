@@ -276,8 +276,32 @@ html{color-scheme:light dark}
   .nav-tab button{flex:none;text-align:left;padding:12px 13px;font-size:14px}
   #tab-home,#tab-stats,#tab-rewards,#tab-vocab,#tab-reset{grid-column:2;grid-row:2;min-width:0}
   .footer-note{grid-column:1/-1;grid-row:3;margin-top:18px;text-align:left}
+  /* auto-fill 会留空轨道 → 宽屏卡片挤在左边; 改 auto-fit 让 4 张卡铺满 */
+  .lang-choice{grid-template-columns:repeat(auto-fit,minmax(180px,1fr))}
   /* 打卡日历在宽屏会被自动列拉伸成稀疏点阵 → 固定 13px 列宽 */
   .cal{grid-template-columns:repeat(18,13px);justify-content:start}
+}
+</style>
+<style id="design-v2">
+/* 视觉升级 v2 (2026-12-19): 与股票站同一套报头/层次语言 */
+:root{--r-sm:10px;--r-md:14px;--r-lg:18px}
+body{font-feature-settings:"tnum" 1}
+.topbar{position:relative;padding-bottom:14px;margin-bottom:18px}
+.topbar::after{content:"";position:absolute;left:0;right:0;bottom:0;height:3px;border-radius:2px;
+  background:linear-gradient(90deg,var(--gold) 0,var(--gold) 64px,oklch(.80 .13 72/.30) 64px,oklch(.80 .13 72/.30) 78px,var(--line) 78px,var(--line) 100%)}
+h1{font-size:25px;letter-spacing:1.4px}
+h1 small{margin-top:5px;letter-spacing:.2px}
+.card{border-radius:var(--r-lg)}
+.tile{border-radius:var(--r-md);background:linear-gradient(180deg,var(--s7),var(--s6))}
+.tile .tv{font-size:22px;letter-spacing:0}
+.tile .tl{font-size:10.5px;letter-spacing:.3px}
+@media (max-width:520px){
+  .topbar{gap:8px;align-items:flex-start}
+  h1{font-size:22px;letter-spacing:1px}
+  h1 small{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}
+  /* 顶部信息条压成一行: 徽章可省略, 按钮不被截断 */
+  .topbar .row-between{width:100%;justify-content:space-between}
+  .acct-btn{max-width:none}
 }
 </style>
 </head>
