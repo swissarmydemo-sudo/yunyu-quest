@@ -1,0 +1,547 @@
+{
+ "lang": "es",
+ "day": 90,
+ "level": "B1",
+ "cert": "DELE",
+ "range": "day61-90",
+ "vocab": [
+  [
+   "«el contestador» 的意思是？",
+   [
+    "听筒",
+    "留言机",
+    "拨号音",
+    "信号"
+   ],
+   1
+  ],
+  [
+   "«marcar» 的意思是？",
+   [
+    "接电话",
+    "挂断",
+    "拨号",
+    "回电"
+   ],
+   2
+  ],
+  [
+   "«la ración» 的意思是？",
+   [
+    "（大）份",
+    "小份",
+    "打包",
+    "前菜"
+   ],
+   0
+  ],
+  [
+   "«caducado» 的意思是？",
+   [
+    "新鲜的",
+    "过期的",
+    "特价的",
+    "冷冻的"
+   ],
+   1
+  ],
+  [
+   "«el semáforo» 的意思是？",
+   [
+    "十字路口",
+    "拐角",
+    "红绿灯",
+    "人行道"
+   ],
+   2
+  ],
+  [
+   "«perderse» 的意思是？",
+   [
+    "到达",
+    "返回",
+    "出发",
+    "迷路"
+   ],
+   3
+  ],
+  [
+   "«el flequillo» 的意思是？",
+   [
+    "长发",
+    "发缝",
+    "卷发",
+    "刘海"
+   ],
+   3
+  ],
+  [
+   "«la avería» 的意思是？",
+   [
+    "保修",
+    "报价",
+    "故障",
+    "维修"
+   ],
+   2
+  ],
+  [
+   "«el presupuesto» 的意思是？",
+   [
+    "发票",
+    "收据",
+    "合同",
+    "报价单"
+   ],
+   3
+  ],
+  [
+   "«el estreno» 的意思是？",
+   [
+    "首映",
+    "排片表",
+    "电影院",
+    "演员"
+   ],
+   0
+  ],
+  [
+   "«el senderismo» 的意思是？",
+   [
+    "游泳",
+    "徒步",
+    "滑雪",
+    "骑行"
+   ],
+   1
+  ],
+  [
+   "«la escala» 的意思是？",
+   [
+    "直飞",
+    "起飞",
+    "中转",
+    "降落"
+   ],
+   2
+  ],
+  [
+   "«soleado» 的意思是？",
+   [
+    "多云的",
+    "刮风的",
+    "潮湿的",
+    "晴朗的"
+   ],
+   3
+  ],
+  [
+   "«el remitente» 的意思是？",
+   [
+    "收件人",
+    "邮递员",
+    "寄件人",
+    "邮票"
+   ],
+   2
+  ],
+  [
+   "«frágil» 的意思是？",
+   [
+    "易碎的",
+    "沉的",
+    "大的",
+    "贵的"
+   ],
+   0
+  ],
+  [
+   "«la taquilla» 的意思是？",
+   [
+    "更衣室",
+    "淋浴",
+    "储物柜",
+    "游泳池"
+   ],
+   2
+  ],
+  [
+   "«recargar» 的意思是？",
+   [
+    "充值",
+    "取消",
+    "签约",
+    "漫游"
+   ],
+   0
+  ],
+  [
+   "«discrepar» 的意思是？",
+   [
+    "同意",
+    "有分歧",
+    "让步",
+    "妥协"
+   ],
+   1
+  ],
+  [
+   "«el argumento» 的意思是？",
+   [
+    "结论",
+    "立场",
+    "论据",
+    "观点"
+   ],
+   0
+  ],
+  [
+   "«la beca» 的意思是？",
+   [
+    "学费",
+    "奖学金",
+    "注册",
+    "学历"
+   ],
+   1
+  ]
+ ],
+ "grammar": [
+  [
+   "（ ）la verdad.（说实话——命令式）",
+   [
+    "Di",
+    "Dice",
+    "Dices",
+    "Diciendo"
+   ],
+   0
+  ],
+  [
+   "No（ ）el teléfono.（别挂电话——否定命令）",
+   [
+    "cuelga",
+    "cuelgues",
+    "colgarás",
+    "colgando"
+   ],
+   1
+  ],
+  [
+   "（ ）recto y gire a la derecha.（直走然后右转——usted 命令）",
+   [
+    "Sigue",
+    "Sigues",
+    "Siga",
+    "Seguir"
+   ],
+   2
+  ],
+  [
+   "Quería（ ）el pelo.（我想剪头发——未完成委婉）",
+   [
+    "cortar",
+    "me corto",
+    "cortado",
+    "cortarme"
+   ],
+   3
+  ],
+  [
+   "¿（ ）arreglado el enchufe?（你修好插座了吗——现在完成时）",
+   [
+    "Has",
+    "Hay",
+    "Haces",
+    "Hiciste"
+   ],
+   0
+  ],
+  [
+   "No creo que（ ）buena idea.（我不觉得这是个好主意——虚拟式）",
+   [
+    "es",
+    "fue",
+    "será",
+    "sea"
+   ],
+   3
+  ],
+  [
+   "Es importante que（ ）a tiempo.（重要的是你要准时到——虚拟式）",
+   [
+    "llegas",
+    "llegarás",
+    "llegues",
+    "llegabas"
+   ],
+   2
+  ],
+  [
+   "Yo（ ）de acuerdo si tuvieras pruebas.（如果你有证据我就同意——条件式）",
+   [
+    "estoy",
+    "estaría",
+    "estaré",
+    "estaba"
+   ],
+   1
+  ],
+  [
+   "La empresa（ ）director trabaja aquí es famosa.（那家总监在这里工作的公司很有名——cuyo）",
+   [
+    "que",
+    "quien",
+    "cuyo",
+    "cual"
+   ],
+   2
+  ],
+  [
+   "Se（ ）que va a llover.（据说要下雨了——被动 se）",
+   [
+    "dice",
+    "dicen",
+    "dicho",
+    "diciendo"
+   ],
+   0
+  ],
+  [
+   "Cuando llegamos, el tren ya（ ）salido.（我们到的时候火车已经开走了——过去完成时）",
+   [
+    "ha",
+    "había",
+    "habrá",
+    "haya"
+   ],
+   1
+  ],
+  [
+   "Mañana（ ）un día muy largo.（明天会是漫长的一天——将来时）",
+   [
+    "es",
+    "era",
+    "será",
+    "sea"
+   ],
+   2
+  ],
+  [
+   "Esta cuota es（ ）barata que aquella.（这个会费比那个便宜——比较级）",
+   [
+    "más",
+    "menos",
+    "tan",
+    "tanto"
+   ],
+   0
+  ],
+  [
+   "—¿Me la puede dar? —Sí,（ ）doy.（—您能把它给我吗？—好的，我把它给您——双代词）",
+   [
+    "le",
+    "me",
+    "lo",
+    "se"
+   ],
+   3
+  ],
+  [
+   "Espero que（ ）buen tiempo.（希望天气好——虚拟式）",
+   [
+    "hace",
+    "hará",
+    "hacía",
+    "haga"
+   ],
+   2
+  ]
+ ],
+ "reading": [
+  {
+   "title": "El nuevo contrato del móvil",
+   "text": "Marta está harta de su tarifa de móvil: cada mes paga demasiado porque su consumo de datos es alto. Esta tarde va a la tienda de su compañía para cambiar de plan. La empleada le explica que hay una promoción: por veinte euros al mes, tiene gigas ilimitados y llamadas gratis. Marta lo piensa y decide contratarla. Además, le regalan un mes gratis de roaming.",
+   "questions": [
+    [
+     "¿Por qué quiere cambiar de tarifa Marta?",
+     [
+      "Porque la señal es mala",
+      "Porque paga demasiado por los datos",
+      "Porque ha perdido el móvil",
+      "Porque la compañía ha cerrado"
+     ],
+     1
+    ],
+    [
+     "¿Cuánto cuesta la nueva tarifa?",
+     [
+      "Diez euros",
+      "Quince euros",
+      "Veinte euros",
+      "Treinta euros"
+     ],
+     2
+    ],
+    [
+     "¿Qué le regalan además?",
+     [
+      "Un móvil nuevo",
+      "Un mes gratis de roaming",
+      "Un descuento en el fijo",
+      "Gigas extra gratis"
+     ],
+     1
+    ]
+   ]
+  },
+  {
+   "title": "¿Ciudad o campo?",
+   "text": "Muchas personas prefieren vivir en el campo porque allí hay tranquilidad y el aire es más limpio. Sin embargo, otras defienden la vida en la ciudad: el transporte público, los hospitales y la oferta cultural. En mi opinión, lo mejor es un término medio: una ciudad pequeña, con servicios pero sin tanto ruido ni contaminación.",
+   "questions": [
+    [
+     "¿Por qué prefieren algunas personas el campo?",
+     [
+      "Por la tranquilidad y el aire limpio",
+      "Por el transporte público",
+      "Por los hospitales",
+      "Por la oferta cultural"
+     ],
+     0
+    ],
+    [
+     "¿Qué defienden los que prefieren la ciudad?",
+     [
+      "La tranquilidad",
+      "El aire limpio",
+      "Los servicios y la cultura",
+      "El silencio"
+     ],
+     2
+    ],
+    [
+     "¿Cuál es la opinión del autor?",
+     [
+      "Prefiere el campo",
+      "Prefiere una gran ciudad",
+      "Prefiere no opinar",
+      "Prefiere una ciudad pequeña con servicios"
+     ],
+     3
+    ]
+   ]
+  }
+ ],
+ "listening": [
+  [
+   "Déjame el mensaje en el contestador.",
+   "¿Qué significa esta frase?",
+   [
+    "在留言机上给我留言",
+    "别给我留言",
+    "留言机坏了",
+    "我删了留言"
+   ],
+   0
+  ],
+  [
+   "Este yogur está caducado.",
+   "¿Qué significa esta frase?",
+   [
+    "这个酸奶很新鲜",
+    "这个酸奶过期了",
+    "我想买这个酸奶",
+    "酸奶在打折"
+   ],
+   1
+  ],
+  [
+   "Siga recto hasta el semáforo.",
+   "¿Qué significa esta frase?",
+   [
+    "直走到红绿灯",
+    "在红绿灯右转",
+    "红绿灯坏了",
+    "过了红绿灯就到了"
+   ],
+   0
+  ],
+  [
+   "La lavadora se ha estropeado otra vez.",
+   "¿Qué significa esta frase?",
+   [
+    "洗衣机修好了",
+    "洗衣机是新买的",
+    "洗衣机又坏了",
+    "我在用洗衣机"
+   ],
+   2
+  ],
+  [
+   "No creo que tengas razón.",
+   "¿Qué significa esta frase?",
+   [
+    "我认为你是对的",
+    "我不认为你是对的",
+    "你没有观点",
+    "我们意见一致"
+   ],
+   1
+  ],
+  [
+   "Te lo devuelvo mañana sin falta.",
+   "¿Qué significa esta frase?",
+   [
+    "我明天可能还给你",
+    "我已经还给你了",
+    "我不想还给你",
+    "我明天一定还给你"
+   ],
+   3
+  ],
+  [
+   "El paquete es frágil, tenga cuidado.",
+   "¿Qué significa esta frase?",
+   [
+    "包裹很重",
+    "包裹已签收",
+    "包裹丢了",
+    "包裹是易碎的，请小心"
+   ],
+   3
+  ],
+  [
+   "Nos apuntamos al gimnasio el lunes.",
+   "¿Qué significa esta frase?",
+   [
+    "我们退了健身卡",
+    "健身房周一关门",
+    "我们周一报名了健身房",
+    "我们周一去跑步"
+   ],
+   2
+  ],
+  [
+   "Se dice que el concierto está agotado.",
+   "¿Qué significa esta frase?",
+   [
+    "音乐会在电视播出",
+    "据说音乐会门票售罄了",
+    "音乐会延期了",
+    "我买了音乐会的票"
+   ],
+   1
+  ],
+  [
+   "Me gustaría que vinieras conmigo.",
+   "¿Qué significa esta frase?",
+   [
+    "你已经跟我来了",
+    "别跟我一起来",
+    "我希望你能和我一起来",
+    "我们已经见过面"
+   ],
+   2
+  ]
+ ]
+}
