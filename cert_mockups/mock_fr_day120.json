@@ -1,0 +1,547 @@
+{
+ "lang": "fr",
+ "day": 120,
+ "level": "B1",
+ "cert": "DELF",
+ "range": "day91-120",
+ "vocab": [
+  [
+   "« envisager » 的意思是？",
+   [
+    "犹豫",
+    "决定",
+    "打算",
+    "放弃"
+   ],
+   2
+  ],
+  [
+   "« hésiter » 的意思是？",
+   [
+    "犹豫",
+    "成功",
+    "尝试",
+    "坚持"
+   ],
+   0
+  ],
+  [
+   "« exiger » 的意思是？",
+   [
+    "强烈要求",
+    "建议",
+    "抱怨",
+    "道歉"
+   ],
+   0
+  ],
+  [
+   "« le litige » 的意思是？",
+   [
+    "退款",
+    "缺陷",
+    "纠纷",
+    "保修"
+   ],
+   2
+  ],
+  [
+   "« céder » 的意思是？",
+   [
+    "坚持",
+    "谈判",
+    "拒绝",
+    "让步"
+   ],
+   3
+  ],
+  [
+   "« renoncer à » 的意思是？",
+   [
+    "获得",
+    "放弃",
+    "坚持",
+    "争取"
+   ],
+   1
+  ],
+  [
+   "« en revanche » 的意思是？",
+   [
+    "相反地",
+    "因此",
+    "而且",
+    "总之"
+   ],
+   0
+  ],
+  [
+   "« par conséquent » 的意思是？",
+   [
+    "然而",
+    "因此",
+    "相反地",
+    "首先"
+   ],
+   1
+  ],
+  [
+   "« la curiosité » 的意思是？",
+   [
+    "好奇心",
+    "动力",
+    "记忆力",
+    "专注力"
+   ],
+   0
+  ],
+  [
+   "« déléguer » 的意思是？",
+   [
+    "合作",
+    "委派",
+    "谈判",
+    "汇报"
+   ],
+   1
+  ],
+  [
+   "« l'algorithme » 的意思是？",
+   [
+    "机器人",
+    "数据",
+    "自动化",
+    "算法"
+   ],
+   3
+  ],
+  [
+   "« le superflu » 的意思是？",
+   [
+    "必需品",
+    "多余之物",
+    "预算",
+    "债务"
+   ],
+   1
+  ],
+  [
+   "« résister à » 的意思是？",
+   [
+    "屈服",
+    "抵制",
+    "诱惑",
+    "满足"
+   ],
+   1
+  ],
+  [
+   "« le dénouement » 的意思是？",
+   [
+    "结局",
+    "情节",
+    "人物",
+    "主题"
+   ],
+   0
+  ],
+  [
+   "« le bénévolat » 的意思是？",
+   [
+    "捐赠",
+    "志愿服务",
+    "团结",
+    "贫困"
+   ],
+   1
+  ],
+  [
+   "« l'empreinte carbone » 的意思是？",
+   [
+    "排放",
+    "碳足迹",
+    "污染",
+    "可持续"
+   ],
+   1
+  ],
+  [
+   "« la malbouffe » 的意思是？",
+   [
+    "有机食品",
+    "家常菜",
+    "营养",
+    "垃圾食品"
+   ],
+   3
+  ],
+  [
+   "« la colocation » 的意思是？",
+   [
+    "产权",
+    "合租",
+    "舒适度",
+    "面积"
+   ],
+   1
+  ],
+  [
+   "« lâcher prise » 的意思是？",
+   [
+    "焦虑",
+    "冥想",
+    "放下",
+    "倦怠"
+   ],
+   2
+  ],
+  [
+   "« l'espérance de vie » 的意思是？",
+   [
+    "出生率",
+    "人口",
+    "养老金",
+    "预期寿命"
+   ],
+   3
+  ]
+ ],
+ "grammar": [
+  [
+   "Quand tu（ ）, appelle-moi.（你到了以后给我打电话）",
+   [
+    "arriveras",
+    "seras arrivé",
+    "es arrivé",
+    "arriverais"
+   ],
+   1
+  ],
+  [
+   "Tu（ ）voir un médecin.（你该去看医生）",
+   [
+    "dois",
+    "devras",
+    "devais",
+    "devrais"
+   ],
+   3
+  ],
+  [
+   "J'exige qu'on me（ ）immédiatement.（我要求立即给我退款）",
+   [
+    "rembourse",
+    "remboursez",
+    "remboursera",
+    "rembourserais"
+   ],
+   0
+  ],
+  [
+   "Il est inacceptable que le service（ ）si lent.（服务这么慢令人无法接受）",
+   [
+    "est",
+    "sera",
+    "soit",
+    "était"
+   ],
+   2
+  ],
+  [
+   "Je（ ）suis habitué à la ville.（我已经习惯城市生活了）",
+   [
+    "m'en",
+    "me le",
+    "me la",
+    "m'y"
+   ],
+   3
+  ],
+  [
+   "Elle parle de ses projets. → Elle（ ）parle souvent.（她经常谈起它们）",
+   [
+    "en",
+    "y",
+    "les",
+    "lui"
+   ],
+   0
+  ],
+  [
+   "（ ）travaillant, j'écoute de la musique.（我边工作边听音乐）",
+   [
+    "En",
+    "Dans",
+    "Sur",
+    "Par"
+   ],
+   0
+  ],
+  [
+   "L'an prochain, je（ ）mes études à l'étranger.（明年我将继续在国外的学业）",
+   [
+    "continue",
+    "continuais",
+    "continuerais",
+    "continuerai"
+   ],
+   3
+  ],
+  [
+   "Ce roman（ ）traduit en chinois.（这部小说已被译成中文）",
+   [
+    "a été",
+    "est allé",
+    "a eu",
+    "était"
+   ],
+   0
+  ],
+  [
+   "Si tu venais, on（ ）un pique-nique.（如果你来，我们就去野餐）",
+   [
+    "fera",
+    "ferait",
+    "faisait",
+    "fait"
+   ],
+   1
+  ],
+  [
+   "C'est la ville dans（ ）il est né.（这是他出生的那座城市）",
+   [
+    "laquelle",
+    "lequel",
+    "que",
+    "qui"
+   ],
+   0
+  ],
+  [
+   "Il faut que nous（ ）nos habitudes.（我们必须改变习惯）",
+   [
+    "changeons",
+    "changions",
+    "changerons",
+    "changerions"
+   ],
+   1
+  ],
+  [
+   "Bien qu'il（ ）difficile, ce projet est intéressant.（尽管难，这个项目很有意思）",
+   [
+    "est",
+    "sera",
+    "soit",
+    "serait"
+   ],
+   2
+  ],
+  [
+   "La femme（ ）fils est mon collègue est médecin.（她儿子是我同事的那位女士是医生）",
+   [
+    "qui",
+    "que",
+    "où",
+    "dont"
+   ],
+   3
+  ],
+  [
+   "On pourrait（ ）le problème autrement.（我们可以换个角度分析这个问题）",
+   [
+    "analyser",
+    "analyses",
+    "analysera",
+    "analysé"
+   ],
+   0
+  ]
+ ],
+ "reading": [
+  {
+   "title": "Le minimalisme : vivre avec moins",
+   "text": "Face à la société de consommation, certains choisissent le minimalisme : acheter moins, garder seulement l'essentiel et se débarrasser du superflu. Pour eux, cette façon de vivre apporte plus de liberté et moins de stress : on dépense moins, on range moins, on réfléchit avant chaque achat. Les critiques répondent pourtant que consommer fait tourner l'économie et que se priver n'a pas de sens. Faut-il vraiment opposer bien-être et consommation ? Chacun tranchera selon ses valeurs.",
+   "questions": [
+    [
+     "Que font les minimalistes avant chaque achat ?",
+     [
+      "Ils achètent tout de suite",
+      "Ils réfléchissent",
+      "Ils empruntent de l'argent",
+      "Ils attendent les soldes"
+     ],
+     1
+    ],
+    [
+     "Quel avantage du minimalisme est mentionné ?",
+     [
+      "Gagner plus d'argent",
+      "Avoir une plus grande maison",
+      "Plus de liberté et moins de stress",
+      "Être plus à la mode"
+     ],
+     2
+    ],
+    [
+     "Que répondent les critiques ?",
+     [
+      "Consommer fait tourner l'économie",
+      "Le minimalisme est obligatoire",
+      "Il faut tout jeter",
+      "Les soldes sont interdits"
+     ],
+     0
+    ]
+   ]
+  },
+  {
+   "title": "Le vieillissement de la population",
+   "text": "Dans beaucoup de pays, la population vieillit : l'espérance de vie augmente tandis que la natalité baisse. Ce changement pose des questions importantes : qui paiera les pensions ? Qui s'occupera des personnes âgées ? Certains proposent de reculer l'âge de la retraite, d'autres demandent plus de solidarité entre les générations. Une chose est sûre : la société devra s'adapter à cette nouvelle démographie.",
+   "questions": [
+    [
+     "Pourquoi la population vieillit-elle ?",
+     [
+      "Parce que la natalité baisse et l'espérance de vie augmente",
+      "Parce que les jeunes partent à l'étranger",
+      "À cause des guerres",
+      "À cause de l'immigration"
+     ],
+     0
+    ],
+    [
+     "Que proposent certains pour résoudre le problème des pensions ?",
+     [
+      "De supprimer les retraites",
+      "De reculer l'âge de la retraite",
+      "D'augmenter la natalité immédiatement",
+      "De réduire le nombre de personnes âgées"
+     ],
+     1
+    ],
+    [
+     "Que devra faire la société selon l'auteur ?",
+     [
+      "S'opposer au changement",
+      "Rester comme avant",
+      "Refuser les personnes âgées",
+      "S'adapter à la nouvelle démographie"
+     ],
+     3
+    ]
+   ]
+  }
+ ],
+ "listening": [
+  [
+   "Dès que j'aurai terminé mon rapport, je t'appellerai.",
+   "这句话的意思是？",
+   [
+    "报告已经交了",
+    "我一完成报告就给你打电话",
+    "我不会打电话",
+    "报告写不完了"
+   ],
+   1
+  ],
+  [
+   "À ta place, je postulerais pour ce poste.",
+   "这句话的意思是？",
+   [
+    "你已经录取了",
+    "这个职位已招满",
+    "换作是我，我就应聘这个职位",
+    "这个职位不适合你"
+   ],
+   2
+  ],
+  [
+   "Je vous prie de bien vouloir m'excuser.",
+   "这句话的意思是？",
+   [
+    "恳请您原谅",
+    "请您稍等",
+    "请您再来一次",
+    "请您签字"
+   ],
+   0
+  ],
+  [
+   "Ce produit est défectueux, je demande un remboursement.",
+   "这句话的意思是？",
+   [
+    "产品很好用",
+    "产品打折了",
+    "我想换货",
+    "产品有缺陷，我要求退款"
+   ],
+   3
+  ],
+  [
+   "Le musée est fermé pour travaux jusqu'à vendredi.",
+   "这句话的意思是？",
+   [
+    "博物馆周五开门",
+    "博物馆整修闭馆至周五",
+    "博物馆免费开放",
+    "博物馆搬走了"
+   ],
+   1
+  ],
+  [
+   "Il est essentiel que chacun participe à la réunion.",
+   "这句话的意思是？",
+   [
+    "会议取消了",
+    "只有经理参会",
+    "每个人都参加会议至关重要",
+    "会议改期了"
+   ],
+   2
+  ],
+  [
+   "J'hésite entre deux formations.",
+   "这句话的意思是？",
+   [
+    "我在两个培训之间犹豫",
+    "我报了两个培训",
+    "两个培训都结束了",
+    "培训太贵了"
+   ],
+   0
+  ],
+  [
+   "Cette start-up risque de faire faillite.",
+   "这句话的意思是？",
+   [
+    "这家公司盈利了",
+    "这家初创公司有破产风险",
+    "这家公司被收购了",
+    "这家公司融资成功"
+   ],
+   1
+  ],
+  [
+   "En France, la presse est protégée par la loi.",
+   "这句话的意思是？",
+   [
+    "新闻界被审查",
+    "新闻界违法了",
+    "新闻界不受任何约束",
+    "在法国，新闻界受法律保护"
+   ],
+   3
+  ],
+  [
+   "Prendre du recul aide à gérer le stress.",
+   "这句话的意思是？",
+   [
+    "压力无法缓解",
+    "逃避压力没用",
+    "拉开距离客观看待有助于缓解压力",
+    "压力越大越好"
+   ],
+   2
+  ]
+ ]
+}
