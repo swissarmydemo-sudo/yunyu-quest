@@ -1,0 +1,547 @@
+{
+ "lang": "fr",
+ "day": 90,
+ "level": "B1",
+ "cert": "DELF",
+ "range": "day61-90",
+ "vocab": [
+  [
+   "« le répondeur » 的意思是？",
+   [
+    "电话",
+    "留言机",
+    "语音信箱",
+    "号码"
+   ],
+   1
+  ],
+  [
+   "« reporter » 的意思是？",
+   [
+    "推迟",
+    "取消",
+    "确认",
+    "接受"
+   ],
+   0
+  ],
+  [
+   "« la cuisson » 的意思是？",
+   [
+    "菜单",
+    "小费",
+    "特色菜",
+    "火候"
+   ],
+   3
+  ],
+  [
+   "« périmé » 的意思是？",
+   [
+    "促销的",
+    "过期的",
+    "破损的",
+    "免费的"
+   ],
+   1
+  ],
+  [
+   "« se perdre » 的意思是？",
+   [
+    "迷路",
+    "转弯",
+    "穿过",
+    "抄近路"
+   ],
+   0
+  ],
+  [
+   "« la frange » 的意思是？",
+   [
+    "卷发",
+    "直发",
+    "刘海",
+    "胡子"
+   ],
+   2
+  ],
+  [
+   "« la tache » 的意思是？",
+   [
+    "洗衣液",
+    "污渍",
+    "柔顺剂",
+    "保修"
+   ],
+   1
+  ],
+  [
+   "« le devis » 的意思是？",
+   [
+    "故障",
+    "水管工",
+    "报价单",
+    "灯泡"
+   ],
+   2
+  ],
+  [
+   "« la randonnée » 的意思是？",
+   [
+    "徒步",
+    "野餐",
+    "烧烤",
+    "演出"
+   ],
+   0
+  ],
+  [
+   "« inoubliable » 的意思是？",
+   [
+    "壮丽的",
+    "难忘的",
+    "无聊的",
+    "昂贵的"
+   ],
+   1
+  ],
+  [
+   "« le destinataire » 的意思是？",
+   [
+    "寄件人",
+    "邮递员",
+    "收件人",
+    "邮票"
+   ],
+   2
+  ],
+  [
+   "« recommandé » 的意思是？",
+   [
+    "免费的",
+    "挂号的",
+    "快递的",
+    "保价的"
+   ],
+   1
+  ],
+  [
+   "« la demi-pension » 的意思是？",
+   [
+    "半食宿",
+    "早餐",
+    "全食宿",
+    "客满"
+   ],
+   0
+  ],
+  [
+   "« l'abonnement » 的意思是？",
+   [
+    "会费",
+    "教练",
+    "会员卡",
+    "更衣室"
+   ],
+   2
+  ],
+  [
+   "« résilier » 的意思是？",
+   [
+    "充值",
+    "解约",
+    "续费",
+    "开通"
+   ],
+   1
+  ],
+  [
+   "« trinquer » 的意思是？",
+   [
+    "庆祝",
+    "送礼",
+    "干杯",
+    "惊喜"
+   ],
+   2
+  ],
+  [
+   "« le point de vue » 的意思是？",
+   [
+    "自由",
+    "真相",
+    "辩论",
+    "观点"
+   ],
+   3
+  ],
+  [
+   "« la rumeur » 的意思是？",
+   [
+    "谣言",
+    "新闻",
+    "独家",
+    "标题"
+   ],
+   0
+  ],
+  [
+   "« le choc culturel » 的意思是？",
+   [
+    "传统",
+    "习俗",
+    "文化冲击",
+    "偏见"
+   ],
+   2
+  ],
+  [
+   "« s'entendre (avec) » 的意思是？",
+   [
+    "争吵",
+    "相处融洽",
+    "服从",
+    "抚养"
+   ],
+   1
+  ]
+ ],
+ "grammar": [
+  [
+   "Samedi, on（ ）au cinéma.（周六我们要去看电影）",
+   [
+    "va",
+    "vas",
+    "vont",
+    "ira"
+   ],
+   0
+  ],
+  [
+   "Tu veux du café ? — Oui, je（ ）veux bien.（好，我要一点）",
+   [
+    "y",
+    "en",
+    "le",
+    "lui"
+   ],
+   1
+  ],
+  [
+   "Tu vas au marché ? — Oui, j'（ ）vais.（是的，我去那儿）",
+   [
+    "y",
+    "en",
+    "le",
+    "la"
+   ],
+   0
+  ],
+  [
+   "Hier, j'（ ）rencontré Julie.（昨天我碰到了 Julie）",
+   [
+    "suis",
+    "as",
+    "a",
+    "ai"
+   ],
+   3
+  ],
+  [
+   "Il（ ）pleuvoir quand je suis sorti.（我出门时正下着雨）",
+   [
+    "a",
+    "avait",
+    "aura",
+    "aurait"
+   ],
+   1
+  ],
+  [
+   "J'ai donné le livre à Marie. → Je（ ）ai donné le livre.（我把书给了她）",
+   [
+    "leur",
+    "la",
+    "lui",
+    "en"
+   ],
+   2
+  ],
+  [
+   "Il faut que tu（ ）à l'heure.（你必须准时到）",
+   [
+    "es",
+    "seras",
+    "sois",
+    "étais"
+   ],
+   2
+  ],
+  [
+   "Si j'avais de l'argent, j'（ ）un grand voyage.（如果我有钱，我就去长途旅行）",
+   [
+    "fais",
+    "ferai",
+    "ferais",
+    "faisais"
+   ],
+   2
+  ],
+  [
+   "Demain, elle（ ）à Paris.（明天她将去巴黎）",
+   [
+    "va",
+    "allait",
+    "irait",
+    "ira"
+   ],
+   3
+  ],
+  [
+   "C'est le film（ ）j'ai vu hier.（这是我昨天看的那部电影）",
+   [
+    "que",
+    "qui",
+    "dont",
+    "où"
+   ],
+   0
+  ],
+  [
+   "La lettre（ ）envoyée par Paul.（这封信是 Paul 寄的）",
+   [
+    "a été",
+    "est allée",
+    "a eu",
+    "était"
+   ],
+   0
+  ],
+  [
+   "Il y a un café（ ）on peut travailler.（有一家可以在里面工作的咖啡馆）",
+   [
+    "qui",
+    "que",
+    "dont",
+    "où"
+   ],
+   3
+  ],
+  [
+   "（ ）travaillant beaucoup, il a réussi.（通过大量工作，他成功了）",
+   [
+    "En",
+    "Dans",
+    "À",
+    "Par"
+   ],
+   0
+  ],
+  [
+   "Le livre（ ）je parle est génial.（我说的那本书棒极了）",
+   [
+    "que",
+    "qui",
+    "dont",
+    "où"
+   ],
+   2
+  ],
+  [
+   "Nous（ ）parlé de ce problème.（我们谈过这个问题）",
+   [
+    "y",
+    "en",
+    "le",
+    "lui"
+   ],
+   1
+  ]
+ ],
+ "reading": [
+  {
+   "title": "La ville ou la campagne ?",
+   "text": "Beaucoup de Français rêvent de quitter la ville pour la campagne. À la campagne, la vie est plus calme : il y a moins de bruit, l'air est pur et le loyer est moins cher. Cependant, les services sont limités : pour voir un médecin ou aller au cinéma, il faut souvent conduire longtemps. En ville, tout est proche, mais la circulation et le stress fatiguent les habitants. Chacun doit donc choisir selon ses priorités.",
+   "questions": [
+    [
+     "Quel est un avantage de la campagne selon le texte ?",
+     [
+      "Plus de services",
+      "L'air pur",
+      "Plus de distractions",
+      "Un meilleur transport"
+     ],
+     1
+    ],
+    [
+     "Quel est un inconvénient de la ville ?",
+     [
+      "Le loyer moins cher",
+      "L'air pur",
+      "La circulation et le stress",
+      "Le calme"
+     ],
+     2
+    ],
+    [
+     "Que conseille l'auteur ?",
+     [
+      "De choisir selon ses priorités",
+      "De vivre seulement en ville",
+      "De vivre seulement à la campagne",
+      "De déménager à l'étranger"
+     ],
+     0
+    ]
+   ]
+  },
+  {
+   "title": "Les réseaux sociaux et les jeunes",
+   "text": "Selon une étude récente, les jeunes passent en moyenne trois heures par jour sur les réseaux sociaux. Certains y trouvent des amis et partagent leurs passions. D'autres, au contraire, se sentent seuls : ils comparent leur vie à celle des autres et perdent confiance en eux. Les experts conseillent de se déconnecter de temps en temps et de parler en vrai avec les proches.",
+   "questions": [
+    [
+     "Combien de temps les jeunes passent-ils en ligne par jour ?",
+     [
+      "Une heure",
+      "Deux heures",
+      "Trois heures",
+      "Quatre heures"
+     ],
+     2
+    ],
+    [
+     "Pourquoi certains jeunes se sentent-ils seuls ?",
+     [
+      "Ils n'ont pas de téléphone",
+      "Ils comparent leur vie à celle des autres",
+      "Ils travaillent trop",
+      "Ils habitent loin"
+     ],
+     1
+    ],
+    [
+     "Que conseillent les experts ?",
+     [
+      "De supprimer internet",
+      "De passer plus de temps en ligne",
+      "De changer de téléphone",
+      "De se déconnecter de temps en temps"
+     ],
+     3
+    ]
+   ]
+  }
+ ],
+ "listening": [
+  [
+   "Je suis désolé, mais je ne suis pas d'accord avec toi.",
+   "这句话的意思是？",
+   [
+    "我完全同意",
+    "请再说一遍",
+    "很抱歉，我不同意你的看法",
+    "我没听懂"
+   ],
+   2
+  ],
+  [
+   "On pourrait se retrouver samedi vers midi ?",
+   "这句话的意思是？",
+   [
+    "我们周六中午左右碰面怎么样",
+    "我们周六已经见过",
+    "周六中午没空",
+    "见面改到周日"
+   ],
+   0
+  ],
+  [
+   "Il faut que je réserve un billet de train.",
+   "这句话的意思是？",
+   [
+    "火车票丢了",
+    "火车取消了",
+    "我退了火车票",
+    "我得订一张火车票"
+   ],
+   3
+  ],
+  [
+   "Ce roman est vraiment captivant, je te le conseille.",
+   "这句话的意思是？",
+   [
+    "这本小说很无聊",
+    "这本小说很吸引人，我推荐给你",
+    "这本小说太贵了",
+    "我没读完这本小说"
+   ],
+   1
+  ],
+  [
+   "J'ai raté mon vol à cause des embouteillages.",
+   "这句话的意思是？",
+   [
+    "因为堵车我误了航班",
+    "航班准点起飞",
+    "我提前到了机场",
+    "机场很近"
+   ],
+   0
+  ],
+  [
+   "Si j'étais toi, je changerais d'opérateur.",
+   "这句话的意思是？",
+   [
+    "我已经换了运营商",
+    "运营商涨价了",
+    "如果我是你，我就换运营商",
+    "你应该投诉运营商"
+   ],
+   2
+  ],
+  [
+   "Le colis sera distribué d'ici deux jours.",
+   "这句话的意思是？",
+   [
+    "包裹丢了",
+    "包裹两天内送达",
+    "包裹已签收",
+    "包裹被退回"
+   ],
+   1
+  ],
+  [
+   "Je me suis coupé les cheveux trop court !",
+   "这句话的意思是？",
+   [
+    "我剪了刘海",
+    "我染了头发",
+    "我去理发店了",
+    "我把头发剪得太短了"
+   ],
+   3
+  ],
+  [
+   "N'oublie pas de recharger ton téléphone.",
+   "这句话的意思是？",
+   [
+    "别忘了给手机充值",
+    "手机没电了",
+    "手机被偷了",
+    "充值到账了"
+   ],
+   0
+  ],
+  [
+   "Cette information n'est pas fiable, vérifie la source.",
+   "这句话的意思是？",
+   [
+    "这信息很可靠",
+    "来源已确认",
+    "这信息不可靠，核实一下来源",
+    "别信任何新闻"
+   ],
+   2
+  ]
+ ]
+}
