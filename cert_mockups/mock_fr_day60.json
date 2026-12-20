@@ -1,0 +1,547 @@
+{
+ "lang": "fr",
+ "day": 60,
+ "level": "A2",
+ "cert": "DELF",
+ "range": "day31-60",
+ "vocab": [
+  [
+   "« l'embarquement » 的意思是？",
+   [
+    "值机",
+    "登机",
+    "出发",
+    "抵达"
+   ],
+   1
+  ],
+  [
+   "« le retard » 的意思是？",
+   [
+    "航班",
+    "座位",
+    "延误",
+    "取消"
+   ],
+   2
+  ],
+  [
+   "« le pourboire » 的意思是？",
+   [
+    "账单",
+    "收据",
+    "折扣",
+    "小费"
+   ],
+   3
+  ],
+  [
+   "« la réduction » 的意思是？",
+   [
+    "价格",
+    "折扣",
+    "退款",
+    "收据"
+   ],
+   1
+  ],
+  [
+   "« la toux » 的意思是？",
+   [
+    "咳嗽",
+    "发烧",
+    "感冒",
+    "流感"
+   ],
+   0
+  ],
+  [
+   "« l'ordonnance » 的意思是？",
+   [
+    "药",
+    "药房",
+    "医生",
+    "处方"
+   ],
+   3
+  ],
+  [
+   "« le clavier » 的意思是？",
+   [
+    "屏幕",
+    "鼠标",
+    "键盘",
+    "打印机"
+   ],
+   2
+  ],
+  [
+   "« le loyer » 的意思是？",
+   [
+    "押金",
+    "租约",
+    "中介",
+    "房租"
+   ],
+   3
+  ],
+  [
+   "« la caution » 的意思是？",
+   [
+    "押金",
+    "房东",
+    "街区",
+    "电梯"
+   ],
+   0
+  ],
+  [
+   "« le propriétaire » 的意思是？",
+   [
+    "租客",
+    "邻居",
+    "房东",
+    "中介"
+   ],
+   2
+  ],
+  [
+   "« un aller-retour » 的意思是？",
+   [
+    "往返票",
+    "单程票",
+    "座位",
+    "换乘"
+   ],
+   0
+  ],
+  [
+   "« le contrôleur » 的意思是？",
+   [
+    "司机",
+    "查票员",
+    "乘务广播",
+    "站台"
+   ],
+   1
+  ],
+  [
+   "« le virement » 的意思是？",
+   [
+    "取款",
+    "转账",
+    "存款",
+    "贷款"
+   ],
+   1
+  ],
+  [
+   "« l'épargne » 的意思是？",
+   [
+    "余额",
+    "费用",
+    "储蓄",
+    "支票"
+   ],
+   2
+  ],
+  [
+   "« le timbre » 的意思是？",
+   [
+    "信封",
+    "包裹",
+    "邮票",
+    "信箱"
+   ],
+   2
+  ],
+  [
+   "« le colis » 的意思是？",
+   [
+    "包裹",
+    "信",
+    "表格",
+    "邮局"
+   ],
+   0
+  ],
+  [
+   "« meublé » 的意思是？",
+   [
+    "宽敞的",
+    "带家具的",
+    "底层的",
+    "新建的"
+   ],
+   1
+  ],
+  [
+   "« allergique » 的意思是？",
+   [
+    "生病的",
+    "康复的",
+    "过敏的",
+    "传染的"
+   ],
+   2
+  ],
+  [
+   "« la correspondance » 的意思是？",
+   [
+    "直达",
+    "晚点",
+    "时刻表",
+    "换乘"
+   ],
+   3
+  ],
+  [
+   "« le distributeur de billets » 的意思是？",
+   [
+    "自动取款机",
+    "柜台",
+    "顾问",
+    "对账单"
+   ],
+   0
+  ]
+ ],
+ "grammar": [
+  [
+   "Hier, nous（ ）au cinéma.（昨天我们去了电影院）",
+   [
+    "allons",
+    "sommes allés",
+    "allions",
+    "irons"
+   ],
+   1
+  ],
+  [
+   "Elle（ ）ses devoirs hier soir.（她昨晚做完了作业）",
+   [
+    "finit",
+    "finissait",
+    "finira",
+    "a fini"
+   ],
+   3
+  ],
+  [
+   "Quand j'étais petit, il y（ ）un parc près de chez moi.（小时候我家附近有个公园）",
+   [
+    "a",
+    "avait",
+    "aura",
+    "aura eu"
+   ],
+   1
+  ],
+  [
+   "Il pleuvait et les gens（ ）des parapluies.（当时下着雨，人们带着伞）",
+   [
+    "portent",
+    "ont porté",
+    "portaient",
+    "porteront"
+   ],
+   2
+  ],
+  [
+   "Tu as vu mes clés ? — Oui, je（ ）ai vues sur la table.（我看见它们在桌上）",
+   [
+    "la",
+    "lui",
+    "leur",
+    "les"
+   ],
+   3
+  ],
+  [
+   "Je téléphone à mes parents. → Je（ ）téléphone.（我给他们打电话）",
+   [
+    "les",
+    "lui",
+    "leur",
+    "en"
+   ],
+   2
+  ],
+  [
+   "Marie est（ ）grande que sa sœur.（Marie 和她姐姐一样高）",
+   [
+    "plus",
+    "moins",
+    "aussi",
+    "très"
+   ],
+   2
+  ],
+  [
+   "C'est le restaurant（ ）cher de la ville.（这是城里最贵的餐厅）",
+   [
+    "plus",
+    "moins",
+    "aussi",
+    "le plus"
+   ],
+   3
+  ],
+  [
+   "Nous（ ）partir ce week-end.（我们这个周末要出发）",
+   [
+    "sommes",
+    "allons",
+    "avons",
+    "vont"
+   ],
+   1
+  ],
+  [
+   "Parlez（ ）fort, s'il vous plaît !（请大点声说！）",
+   [
+    "plus",
+    "beaucoup",
+    "très",
+    "bien"
+   ],
+   0
+  ],
+  [
+   "Ils（ ）à Paris l'année dernière.（他们去年住在巴黎）",
+   [
+    "habitent",
+    "ont habité",
+    "habitaient",
+    "habiteront"
+   ],
+   2
+  ],
+  [
+   "J'（ ）mangé une pizza ce midi.（我今天中午吃了一个披萨）",
+   [
+    "as",
+    "a",
+    "ai",
+    "ont"
+   ],
+   2
+  ],
+  [
+   "Vous（ ）ce film hier ?（你们昨天看了这部电影吗？）",
+   [
+    "voyez",
+    "avez vu",
+    "voyiez",
+    "verrez"
+   ],
+   1
+  ],
+  [
+   "Pierre court（ ）vite que Paul.（Pierre 跑得不如 Paul 快）",
+   [
+    "plus",
+    "moins",
+    "aussi",
+    "très"
+   ],
+   1
+  ],
+  [
+   "（ ）à droite après l'église !（过了教堂向右转！）",
+   [
+    "Tourne",
+    "Tournes",
+    "Tourner",
+    "Tournant"
+   ],
+   0
+  ]
+ ],
+ "reading": [
+  {
+   "title": "Un week-end à la mer",
+   "text": "Samedi dernier, Claire et son mari sont partis à la mer en train. Ils ont réservé une petite chambre d'hôtel près de la plage. Le matin, il faisait beau : ils ont marché sur le sable et pris des photos. L'après-midi, le temps a changé, il a commencé à pleuvoir. Alors, ils sont allés dans un musée. Le soir, ils ont mangé dans un restaurant de poisson. C'était un week-end inoubliable.",
+   "questions": [
+    [
+     "Comment sont-ils allés à la mer ?",
+     [
+      "En voiture",
+      "En train",
+      "En bus",
+      "À pied"
+     ],
+     1
+    ],
+    [
+     "Qu'ont-ils fait l'après-midi ?",
+     [
+      "Ils ont nagé",
+      "Ils sont rentrés",
+      "Ils sont allés dans un musée",
+      "Ils ont mangé au restaurant"
+     ],
+     2
+    ],
+    [
+     "Comment était le week-end ?",
+     [
+      "Inoubliable",
+      "Ennuyeux",
+      "Fatigant",
+      "Court"
+     ],
+     0
+    ]
+   ]
+  },
+  {
+   "title": "Louer un appartement",
+   "text": "Thomas cherche un appartement à Lyon. Il a visité un studio de 25 m² hier : il est meublé et spacieux, mais le loyer est un peu cher — 650 euros par mois, plus 60 euros de charges. Le propriétaire demande aussi une caution d'un mois. Le studio est au troisième étage, mais l'ascenseur est en panne. Thomas hésite encore.",
+   "questions": [
+    [
+     "Quel appartement Thomas a-t-il visité ?",
+     [
+      "Un studio meublé",
+      "Un appartement vide",
+      "Une chambre chez l'habitant",
+      "Un deux-pièces"
+     ],
+     0
+    ],
+    [
+     "Combien coûte le loyer par mois ?",
+     [
+      "60 euros",
+      "650 euros",
+      "710 euros",
+      "25 euros"
+     ],
+     1
+    ],
+    [
+     "Pourquoi Thomas hésite-t-il ?",
+     [
+      "Le studio est trop petit",
+      "Le quartier est bruyant",
+      "Le loyer est cher et l'ascenseur est en panne",
+      "Il n'y a pas de cuisine"
+     ],
+     2
+    ]
+   ]
+  }
+ ],
+ "listening": [
+  [
+   "Le vol pour Nice est retardé de deux heures.",
+   "这句话的意思是？",
+   [
+    "航班取消了",
+    "航班提前两小时",
+    "航班准点",
+    "飞往尼斯的航班延误两小时"
+   ],
+   3
+  ],
+  [
+   "J'ai déjà pris mes médicaments ce matin.",
+   "这句话的意思是？",
+   [
+    "我今天早上已经吃过药了",
+    "我还没吃药",
+    "药在药房",
+    "我早上忘了吃药"
+   ],
+   0
+  ],
+  [
+   "Il faut d'abord remplir ce formulaire.",
+   "这句话的意思是？",
+   [
+    "先签字",
+    "表格丢了",
+    "得先填这张表",
+    "不用填表"
+   ],
+   2
+  ],
+  [
+   "Je voudrais ouvrir un compte, s'il vous plaît.",
+   "这句话的意思是？",
+   [
+    "我想开一个账户",
+    "我想取钱",
+    "我想换钱",
+    "账户冻结了"
+   ],
+   0
+  ],
+  [
+   "Nous sommes descendus à la mauvaise gare.",
+   "这句话的意思是？",
+   [
+    "我们到站了",
+    "我们下错站了",
+    "我们错过了火车",
+    "我们在等火车"
+   ],
+   1
+  ],
+  [
+   "Ce produit est périmé, je voudrais l'échanger.",
+   "这句话的意思是？",
+   [
+    "这个产品打折了",
+    "这个产品坏了想退款",
+    "这个产品过期了，我想换货",
+    "这个产品是赠品"
+   ],
+   2
+  ],
+  [
+   "Le médecin m'a prescrit un sirop.",
+   "这句话的意思是？",
+   [
+    "医生给我打了一针",
+    "医生让我住院",
+    "医生量了体温",
+    "医生给我开了一瓶糖浆"
+   ],
+   3
+  ],
+  [
+   "Je peux payer par carte bancaire ?",
+   "这句话的意思是？",
+   [
+    "我可以刷卡吗",
+    "卡被吞了",
+    "密码错了",
+    "只收现金"
+   ],
+   0
+  ],
+  [
+   "Le TGV part du quai numéro sept.",
+   "这句话的意思是？",
+   [
+    "高铁晚点了",
+    "高铁从7号站台发车",
+    "高铁直达里昂",
+    "7点发车"
+   ],
+   1
+  ],
+  [
+   "Il y a une fuite dans la cuisine.",
+   "这句话的意思是？",
+   [
+    "厨房着火了",
+    "水龙头关了",
+    "厨房漏水了",
+    "厨房很干净"
+   ],
+   2
+  ]
+ ]
+}
