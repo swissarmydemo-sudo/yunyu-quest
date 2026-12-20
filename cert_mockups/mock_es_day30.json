@@ -1,0 +1,547 @@
+{
+ "lang": "es",
+ "day": 30,
+ "level": "A2",
+ "cert": "DELE",
+ "range": "day1-30",
+ "vocab": [
+  [
+   "«la familia» 的意思是？",
+   [
+    "家庭",
+    "学校",
+    "医院",
+    "商店"
+   ],
+   0
+  ],
+  [
+   "«el hermano» 的意思是？",
+   [
+    "姐妹",
+    "兄弟",
+    "父亲",
+    "儿子"
+   ],
+   1
+  ],
+  [
+   "«el pescado» 的意思是？",
+   [
+    "鸡肉",
+    "牛肉",
+    "鱼",
+    "猪肉"
+   ],
+   2
+  ],
+  [
+   "«el queso» 的意思是？",
+   [
+    "牛奶",
+    "面包",
+    "咖啡",
+    "奶酪"
+   ],
+   3
+  ],
+  [
+   "«la cuenta» 的意思是？",
+   [
+    "账单",
+    "菜单",
+    "小费",
+    "收据"
+   ],
+   0
+  ],
+  [
+   "«el camarero» 的意思是？",
+   [
+    "厨师",
+    "服务员",
+    "顾客",
+    "经理"
+   ],
+   1
+  ],
+  [
+   "«la lluvia» 的意思是？",
+   [
+    "雪",
+    "风",
+    "雨",
+    "云"
+   ],
+   2
+  ],
+  [
+   "«el viento» 的意思是？",
+   [
+    "太阳",
+    "雨",
+    "雾",
+    "风"
+   ],
+   3
+  ],
+  [
+   "«el billete» 的意思是？",
+   [
+    "票",
+    "钥匙",
+    "行李",
+    "护照"
+   ],
+   0
+  ],
+  [
+   "«la estación» 的意思是？",
+   [
+    "机场",
+    "车站",
+    "商场",
+    "广场"
+   ],
+   1
+  ],
+  [
+   "«el aeropuerto» 的意思是？",
+   [
+    "车站",
+    "商场",
+    "机场",
+    "广场"
+   ],
+   2
+  ],
+  [
+   "«caro» 的意思是？",
+   [
+    "便宜的",
+    "新的",
+    "好的",
+    "贵的"
+   ],
+   3
+  ],
+  [
+   "«barato» 的意思是？",
+   [
+    "便宜的",
+    "贵的",
+    "旧的",
+    "大的"
+   ],
+   0
+  ],
+  [
+   "«la falda» 的意思是？",
+   [
+    "衬衫",
+    "裙子",
+    "裤子",
+    "外套"
+   ],
+   1
+  ],
+  [
+   "«los zapatos» 的意思是？",
+   [
+    "帽子",
+    "手套",
+    "鞋子",
+    "袜子"
+   ],
+   2
+  ],
+  [
+   "«probarse» 的意思是？",
+   [
+    "购买",
+    "退换",
+    "洗涤",
+    "试穿"
+   ],
+   3
+  ],
+  [
+   "«la fiebre» 的意思是？",
+   [
+    "发烧",
+    "感冒",
+    "咳嗽",
+    "头痛"
+   ],
+   0
+  ],
+  [
+   "«el medicamento» 的意思是？",
+   [
+    "处方",
+    "药",
+    "医生",
+    "医院"
+   ],
+   1
+  ],
+  [
+   "«el partido» 的意思是？",
+   [
+    "训练",
+    "球队",
+    "比赛",
+    "球场"
+   ],
+   2
+  ],
+  [
+   "«la maleta» 的意思是？",
+   [
+    "钱包",
+    "背包",
+    "手提袋",
+    "行李箱"
+   ],
+   3
+  ]
+ ],
+ "grammar": [
+  [
+   "Yo（ ）estudiante.（我是学生——ser）",
+   [
+    "soy",
+    "eres",
+    "es",
+    "estoy"
+   ],
+   0
+  ],
+  [
+   "María（ ）en Madrid.（玛丽亚在马德里——estar）",
+   [
+    "es",
+    "está",
+    "soy",
+    "eres"
+   ],
+   1
+  ],
+  [
+   "Nosotros（ ）español.（我们说西班牙语——现在时变位）",
+   [
+    "habla",
+    "hablas",
+    "hablamos",
+    "hablan"
+   ],
+   2
+  ],
+  [
+   "（ ）libro es interesante.（这本书很有趣——定冠词）",
+   [
+    "El",
+    "Un",
+    "La",
+    "Una"
+   ],
+   0
+  ],
+  [
+   "Quiero（ ）manzana.（我想要一个苹果——不定冠词）",
+   [
+    "un",
+    "una",
+    "unos",
+    "unas"
+   ],
+   1
+  ],
+  [
+   "No（ ）nada.（我什么都不知道——否定）",
+   [
+    "sabes",
+    "sabe",
+    "sé",
+    "sabemos"
+   ],
+   2
+  ],
+  [
+   "¿（ ）vives?（你住哪里？——疑问词）",
+   [
+    "Qué",
+    "Dónde",
+    "Cuándo",
+    "Quién"
+   ],
+   1
+  ],
+  [
+   "Las casas（ ）blancas.（这些房子是白色的——名词性数）",
+   [
+    "es",
+    "son",
+    "eres",
+    "soy"
+   ],
+   1
+  ],
+  [
+   "Ayer（ ）al cine.（昨天我去了电影院——简单过去）",
+   [
+    "voy",
+    "iba",
+    "fui",
+    "voy a ir"
+   ],
+   2
+  ],
+  [
+   "Cuando era niño,（ ）mucho.（小时候我常玩——未完成过去）",
+   [
+    "juego",
+    "jugué",
+    "jugaré",
+    "jugaba"
+   ],
+   3
+  ],
+  [
+   "Este coche es（ ）caro que aquel.（这车比那辆贵——比较级）",
+   [
+    "más",
+    "menos",
+    "tan",
+    "muy"
+   ],
+   0
+  ],
+  [
+   "Voy（ ）comprar pan.（我要去买面包——ir a 将来）",
+   [
+    "en",
+    "a",
+    "de",
+    "para"
+   ],
+   1
+  ],
+  [
+   "Ella（ ）a trabajar mañana.（她明天要工作）",
+   [
+    "van",
+    "voy",
+    "vas",
+    "va"
+   ],
+   3
+  ],
+  [
+   "Hay（ ）libros en la mesa.（桌上有几本书）",
+   [
+    "unos",
+    "un",
+    "una",
+    "el"
+   ],
+   0
+  ],
+  [
+   "Mi hermana y yo（ ）estudiantes.（我姐姐和我是学生）",
+   [
+    "es",
+    "soy",
+    "sois",
+    "somos"
+   ],
+   3
+  ]
+ ],
+ "reading": [
+  {
+   "title": "Mi familia",
+   "text": "Me llamo Carlos y tengo veinticinco años. Vivo en Madrid con mi familia. Mi padre se llama Antonio y es médico. Mi madre se llama Carmen y es profesora. Tengo un hermano que se llama David y una hermana que se llama Lucía. Los fines de semana vamos juntos al parque o comemos en un restaurante. Mi familia es muy importante para mí.",
+   "questions": [
+    [
+     "¿Cómo se llama el padre de Carlos?",
+     [
+      "Carmen",
+      "Antonio",
+      "David",
+      "Lucía"
+     ],
+     1
+    ],
+    [
+     "¿Qué es la madre de Carlos?",
+     [
+      "Médica",
+      "Profesora",
+      "Enfermera",
+      "Abogada"
+     ],
+     1
+    ],
+    [
+     "¿Qué hacen los fines de semana?",
+     [
+      "Van al cine solos",
+      "Estudian en casa",
+      "Van al parque o comen en un restaurante",
+      "Trabajan mucho"
+     ],
+     2
+    ]
+   ]
+  },
+  {
+   "title": "En el restaurante",
+   "text": "Esta noche Ana y su marido cenan en un restaurante español. Primero piden una sopa y una ensalada. De segundo, Ana come pescado y su marido come pollo. De postre, los dos quieren flan. La comida está deliciosa. Al final, el camarero trae la cuenta: son treinta euros. Ana paga con tarjeta.",
+   "questions": [
+    [
+     "¿Qué piden primero?",
+     [
+      "Pescado y pollo",
+      "Flan",
+      "Una sopa y una ensalada",
+      "La cuenta"
+     ],
+     2
+    ],
+    [
+     "¿Qué come Ana de segundo?",
+     [
+      "Sopa",
+      "Pollo",
+      "Flan",
+      "Pescado"
+     ],
+     3
+    ],
+    [
+     "¿Cómo paga Ana?",
+     [
+      "Con efectivo",
+      "Con tarjeta",
+      "Con un vale",
+      "No paga"
+     ],
+     1
+    ]
+   ]
+  }
+ ],
+ "listening": [
+  [
+   "Buenos días.",
+   "¿Qué significa esta frase?",
+   [
+    "晚上好",
+    "下午好",
+    "早上好",
+    "再见"
+   ],
+   2
+  ],
+  [
+   "Me llamo Ana.",
+   "¿Qué significa esta frase?",
+   [
+    "她叫安娜",
+    "我叫安娜",
+    "我认识安娜",
+    "安娜不在"
+   ],
+   1
+  ],
+  [
+   "Quiero un café, por favor.",
+   "¿Qué significa esta frase?",
+   [
+    "我想要一杯咖啡",
+    "咖啡好了",
+    "我不喜欢咖啡",
+    "咖啡太贵了"
+   ],
+   0
+  ],
+  [
+   "Hoy hace mucho calor.",
+   "¿Qué significa esta frase?",
+   [
+    "今天很冷",
+    "今天下雨",
+    "今天刮风",
+    "今天很热"
+   ],
+   3
+  ],
+  [
+   "El tren llega a las ocho.",
+   "¿Qué significa esta frase?",
+   [
+    "火车八点出发",
+    "火车八点到",
+    "火车晚点八小时",
+    "八点有火车票"
+   ],
+   1
+  ],
+  [
+   "No me gusta el pescado.",
+   "¿Qué significa esta frase?",
+   [
+    "我喜欢鱼",
+    "我买了鱼",
+    "我不喜欢鱼",
+    "鱼不新鲜"
+   ],
+   2
+  ],
+  [
+   "¿Cuánto cuesta esta camisa?",
+   "¿Qué significa esta frase?",
+   [
+    "这件衬衫多少钱",
+    "这件衬衫什么颜色",
+    "这件衬衫什么尺码",
+    "这件衬衫在哪买的"
+   ],
+   0
+  ],
+  [
+   "Mañana voy a viajar a Barcelona.",
+   "¿Qué significa esta frase?",
+   [
+    "我昨天去了巴塞罗那",
+    "我住在巴塞罗那",
+    "我不想去巴塞罗那",
+    "明天我要去巴塞罗那旅行"
+   ],
+   3
+  ],
+  [
+   "Mi hermana es profesora.",
+   "¿Qué significa esta frase?",
+   [
+    "我姐姐是老师",
+    "我姐姐是学生",
+    "老师是我朋友",
+    "我有一个姐姐"
+   ],
+   0
+  ],
+  [
+   "La farmacia está cerca del hospital.",
+   "¿Qué significa esta frase?",
+   [
+    "药店在医院里",
+    "药店离医院很近",
+    "医院离药店很远",
+    "药店关门了"
+   ],
+   1
+  ]
+ ]
+}
