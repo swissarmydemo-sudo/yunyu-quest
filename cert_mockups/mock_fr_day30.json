@@ -1,0 +1,547 @@
+{
+ "lang": "fr",
+ "day": 30,
+ "level": "A2",
+ "cert": "DELF",
+ "range": "day1-30",
+ "vocab": [
+  [
+   "« le pain » 的意思是？",
+   [
+    "面包",
+    "牛奶",
+    "奶酪",
+    "米饭"
+   ],
+   0
+  ],
+  [
+   "« la sœur » 的意思是？",
+   [
+    "兄弟",
+    "女儿",
+    "姐妹",
+    "母亲"
+   ],
+   2
+  ],
+  [
+   "« hier » 的意思是？",
+   [
+    "今天",
+    "明天",
+    "现在",
+    "昨天"
+   ],
+   3
+  ],
+  [
+   "« le métro » 的意思是？",
+   [
+    "火车",
+    "公交车",
+    "出租车",
+    "地铁"
+   ],
+   3
+  ],
+  [
+   "« cher » 的意思是？",
+   [
+    "便宜的",
+    "新的",
+    "贵的",
+    "好看的"
+   ],
+   2
+  ],
+  [
+   "« la fièvre » 的意思是？",
+   [
+    "咳嗽",
+    "感冒",
+    "发烧",
+    "处方"
+   ],
+   2
+  ],
+  [
+   "« la plage » 的意思是？",
+   [
+    "海滩",
+    "山",
+    "城市",
+    "街道"
+   ],
+   0
+  ],
+  [
+   "« gagner » 的意思是？",
+   [
+    "输",
+    "赢",
+    "玩",
+    "跑"
+   ],
+   1
+  ],
+  [
+   "« écouter » 的意思是？",
+   [
+    "看",
+    "听",
+    "说",
+    "写"
+   ],
+   1
+  ],
+  [
+   "« tout droit » 的意思是？",
+   [
+    "向左",
+    "直走",
+    "向右",
+    "掉头"
+   ],
+   1
+  ],
+  [
+   "« la valise » 的意思是？",
+   [
+    "钥匙",
+    "房间",
+    "护照",
+    "行李箱"
+   ],
+   3
+  ],
+  [
+   "« déjà » 的意思是？",
+   [
+    "还",
+    "已经",
+    "从不",
+    "经常"
+   ],
+   1
+  ],
+  [
+   "« le collègue » 的意思是？",
+   [
+    "同事",
+    "老板",
+    "客户",
+    "司机"
+   ],
+   0
+  ],
+  [
+   "« essayer » 的意思是？",
+   [
+    "买",
+    "卖",
+    "退",
+    "试穿"
+   ],
+   3
+  ],
+  [
+   "« la neige » 的意思是？",
+   [
+    "雨",
+    "风",
+    "太阳",
+    "雪"
+   ],
+   3
+  ],
+  [
+   "« boire » 的意思是？",
+   [
+    "吃",
+    "做",
+    "准备",
+    "喝"
+   ],
+   3
+  ],
+  [
+   "« l'addition » 的意思是？",
+   [
+    "菜单",
+    "服务员",
+    "账单",
+    "小费"
+   ],
+   2
+  ],
+  [
+   "« souvent » 的意思是？",
+   [
+    "有时",
+    "从不",
+    "经常",
+    "马上"
+   ],
+   2
+  ],
+  [
+   "« réserver » 的意思是？",
+   [
+    "预订",
+    "取消",
+    "确认",
+    "到达"
+   ],
+   0
+  ],
+  [
+   "« de rien » 的意思是？",
+   [
+    "非常感谢",
+    "对不起",
+    "不客气",
+    "请慢用"
+   ],
+   2
+  ]
+ ],
+ "grammar": [
+  [
+   "Elle（ ）française.（她是法国人）",
+   [
+    "est",
+    "a",
+    "es",
+    "sont"
+   ],
+   0
+  ],
+  [
+   "Nous（ ）un frère.（我们有一个兄弟）",
+   [
+    "sommes",
+    "avons",
+    "avez",
+    "ont"
+   ],
+   1
+  ],
+  [
+   "Marie（ ）à Paris.（Marie 住在巴黎）",
+   [
+    "habite",
+    "habites",
+    "habitent",
+    "habitez"
+   ],
+   0
+  ],
+  [
+   "C'est（ ）livre intéressant.（这是一本有趣的书）",
+   [
+    "une",
+    "le",
+    "un",
+    "des"
+   ],
+   2
+  ],
+  [
+   "Il（ ）aime pas le café.（他不喜欢咖啡）",
+   [
+    "pas",
+    "non",
+    "de",
+    "ne"
+   ],
+   3
+  ],
+  [
+   "（ ）est le restaurant ?（餐厅在哪里？）",
+   [
+    "Qui",
+    "Quand",
+    "Où",
+    "Pourquoi"
+   ],
+   2
+  ],
+  [
+   "Elle est（ ）.（她个子小，petit 的阴性形式）",
+   [
+    "petit",
+    "petite",
+    "petits",
+    "petites"
+   ],
+   1
+  ],
+  [
+   "Quand j'étais petit, je（ ）au village.（小时候我住在村里）",
+   [
+    "habite",
+    "habitais",
+    "ai habité",
+    "habiterai"
+   ],
+   1
+  ],
+  [
+   "Tu vois Marie ? — Oui, je（ ）vois.（是的，我看见她）",
+   [
+    "la",
+    "le",
+    "lui",
+    "les"
+   ],
+   0
+  ],
+  [
+   "Paul est（ ）grand que Marie.（Paul 比 Marie 高）",
+   [
+    "moins",
+    "aussi",
+    "très",
+    "plus"
+   ],
+   3
+  ],
+  [
+   "Nous（ ）voyager demain.（我们明天要去旅行）",
+   [
+    "sommes",
+    "allons",
+    "vont",
+    "allez"
+   ],
+   1
+  ],
+  [
+   "（ ）la porte, s'il te plaît !（请开门！）",
+   [
+    "Ouvre",
+    "Ouvres",
+    "Ouvrir",
+    "Ouvrez"
+   ],
+   0
+  ],
+  [
+   "Vous（ ）des amis à Lyon.（你们在里昂有朋友）",
+   [
+    "avons",
+    "avez",
+    "as",
+    "ont"
+   ],
+   1
+  ],
+  [
+   "Elle ne mange（ ）de viande.（她不吃肉）",
+   [
+    "ne",
+    "rien",
+    "jamais",
+    "pas"
+   ],
+   3
+  ],
+  [
+   "（ ）heure est-il ?（现在几点？）",
+   [
+    "Quel",
+    "Quelle",
+    "Quels",
+    "Quelles"
+   ],
+   1
+  ]
+ ],
+ "reading": [
+  {
+   "title": "Ma journée",
+   "text": "Je m'appelle Léa. J'habite à Lyon avec ma famille. Je suis étudiante. Tous les matins, je me lève à sept heures. Je mange du pain et je bois du café. Ensuite, je vais à l'université en métro. L'après-midi, j'étudie à la bibliothèque. Le soir, je regarde la télé ou je parle avec mes parents. Le week-end, j'aime nager avec mes amies.",
+   "questions": [
+    [
+     "Où habite Léa ?",
+     [
+      "À Paris",
+      "À Lyon",
+      "À Marseille",
+      "Avec ses amies"
+     ],
+     1
+    ],
+    [
+     "Comment va-t-elle à l'université ?",
+     [
+      "À pied",
+      "En bus",
+      "En métro",
+      "En voiture"
+     ],
+     2
+    ],
+    [
+     "Qu'est-ce qu'elle aime faire le week-end ?",
+     [
+      "Regarder la télé",
+      "Étudier",
+      "Nager avec ses amies",
+      "Parler avec ses parents"
+     ],
+     2
+    ]
+   ]
+  },
+  {
+   "title": "Au restaurant",
+   "text": "Ce soir, Marc et Anna sont au restaurant. Le serveur donne le menu. Anna prend une salade et un poisson ; elle aime bien les légumes. Marc choisit un poulet avec du riz. Pour boire, ils commandent de l'eau. Le repas est délicieux. À la fin, Marc paie l'addition et laisse un petit pourboire.",
+   "questions": [
+    [
+     "Que prend Anna ?",
+     [
+      "Un poulet",
+      "Une salade et un poisson",
+      "Du riz",
+      "Un dessert"
+     ],
+     1
+    ],
+    [
+     "Que boivent-ils ?",
+     [
+      "Du vin",
+      "Du café",
+      "De l'eau",
+      "Du thé"
+     ],
+     2
+    ],
+    [
+     "Qui paie l'addition ?",
+     [
+      "Anna",
+      "Le serveur",
+      "Personne",
+      "Marc"
+     ],
+     3
+    ]
+   ]
+  }
+ ],
+ "listening": [
+  [
+   "Je m'appelle Pierre.",
+   "这句话的意思是？",
+   [
+    "他叫 Pierre",
+    "我叫 Pierre",
+    "你叫 Pierre",
+    "Pierre 不在家"
+   ],
+   1
+  ],
+  [
+   "Il est huit heures.",
+   "这句话的意思是？",
+   [
+    "现在八点",
+    "八点开始",
+    "八点结束",
+    "迟到八分钟"
+   ],
+   0
+  ],
+  [
+   "Nous avons deux enfants.",
+   "这句话的意思是？",
+   [
+    "他们有两个孩子",
+    "我们有两个孩子",
+    "你们有两个孩子",
+    "孩子两岁了"
+   ],
+   1
+  ],
+  [
+   "Il fait beau aujourd'hui.",
+   "这句话的意思是？",
+   [
+    "今天天气好",
+    "今天下雨",
+    "今天很冷",
+    "今天有风"
+   ],
+   0
+  ],
+  [
+   "Je voudrais un café, s'il vous plaît.",
+   "这句话的意思是？",
+   [
+    "咖啡很好喝",
+    "请给我茶",
+    "我想要一杯咖啡",
+    "咖啡太贵了"
+   ],
+   2
+  ],
+  [
+   "Le train part à neuf heures et demie.",
+   "这句话的意思是？",
+   [
+    "火车九点到达",
+    "火车九点半出发",
+    "火车晚点半小时",
+    "九点半有趟火车"
+   ],
+   1
+  ],
+  [
+   "Cette robe est trop chère.",
+   "这句话的意思是？",
+   [
+    "这条裙子很漂亮",
+    "这条裙子太便宜",
+    "我想买这条裙子",
+    "这条裙子太贵了"
+   ],
+   3
+  ],
+  [
+   "J'ai mal à la tête.",
+   "这句话的意思是？",
+   [
+    "我肚子疼",
+    "我嗓子疼",
+    "我头疼",
+    "我发烧了"
+   ],
+   2
+  ],
+  [
+   "Tournez à gauche après le pont.",
+   "这句话的意思是？",
+   [
+    "过桥后向左转",
+    "过桥后向右转",
+    "桥在左边",
+    "直走过桥"
+   ],
+   0
+  ],
+  [
+   "À demain !",
+   "这句话的意思是？",
+   [
+    "再见",
+    "明天见",
+    "今天见",
+    "晚安"
+   ],
+   1
+  ]
+ ]
+}
