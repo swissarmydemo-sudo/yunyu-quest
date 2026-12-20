@@ -1,0 +1,547 @@
+{
+ "lang": "es",
+ "day": 60,
+ "level": "A2",
+ "cert": "DELE",
+ "range": "day31-60",
+ "vocab": [
+  [
+   "«el vuelo» 的意思是？",
+   [
+    "航班",
+    "车票",
+    "机场",
+    "登机口"
+   ],
+   0
+  ],
+  [
+   "«el retraso» 的意思是？",
+   [
+    "延误",
+    "提前",
+    "取消",
+    "到达"
+   ],
+   1
+  ],
+  [
+   "«la aduana» 的意思是？",
+   [
+    "海关",
+    "银行",
+    "邮局",
+    "车站"
+   ],
+   2
+  ],
+  [
+   "«despegar» 的意思是？",
+   [
+    "降落",
+    "滑行",
+    "停靠",
+    "起飞"
+   ],
+   3
+  ],
+  [
+   "«el equipaje» 的意思是？",
+   [
+    "行李",
+    "护照",
+    "签证",
+    "机票"
+   ],
+   0
+  ],
+  [
+   "«el postre» 的意思是？",
+   [
+    "前菜",
+    "主菜",
+    "饮料",
+    "甜点"
+   ],
+   3
+  ],
+  [
+   "«la propina» 的意思是？",
+   [
+    "账单",
+    "小费",
+    "折扣",
+    "发票"
+   ],
+   1
+  ],
+  [
+   "«el descuento» 的意思是？",
+   [
+    "价格",
+    "退款",
+    "优惠券",
+    "折扣"
+   ],
+   3
+  ],
+  [
+   "«el reembolso» 的意思是？",
+   [
+    "退款",
+    "付款",
+    "转账",
+    "存款"
+   ],
+   0
+  ],
+  [
+   "«la talla» 的意思是？",
+   [
+    "颜色",
+    "款式",
+    "尺码",
+    "品牌"
+   ],
+   2
+  ],
+  [
+   "«el resfriado» 的意思是？",
+   [
+    "流感",
+    "发烧",
+    "头痛",
+    "感冒"
+   ],
+   3
+  ],
+  [
+   "«la receta» 的意思是？",
+   [
+    "药片",
+    "处方",
+    "病人",
+    "诊所"
+   ],
+   1
+  ],
+  [
+   "«el teclado» 的意思是？",
+   [
+    "屏幕",
+    "鼠标",
+    "键盘",
+    "打印机"
+   ],
+   2
+  ],
+  [
+   "«la reunión» 的意思是？",
+   [
+    "报告",
+    "培训",
+    "办公室",
+    "会议"
+   ],
+   3
+  ],
+  [
+   "«el informe» 的意思是？",
+   [
+    "合同",
+    "报告",
+    "邮件",
+    "签名"
+   ],
+   1
+  ],
+  [
+   "«el tío» 的意思是？",
+   [
+    "祖父",
+    "孙子",
+    "叔叔/舅舅",
+    "表哥"
+   ],
+   2
+  ],
+  [
+   "«la tormenta» 的意思是？",
+   [
+    "微风",
+    "雷雨",
+    "彩虹",
+    "大雾"
+   ],
+   1
+  ],
+  [
+   "«el paraguas» 的意思是？",
+   [
+    "雨伞",
+    "太阳镜",
+    "帽子",
+    "手套"
+   ],
+   0
+  ],
+  [
+   "«el gimnasio» 的意思是？",
+   [
+    "游泳池",
+    "操场",
+    "健身房",
+    "体育场"
+   ],
+   2
+  ],
+  [
+   "«el préstamo» 的意思是？",
+   [
+    "存款",
+    "利息",
+    "余额",
+    "贷款"
+   ],
+   3
+  ]
+ ],
+ "grammar": [
+  [
+   "Hoy（ ）trabajado mucho.（今天我工作了很多——现在完成时）",
+   [
+    "he",
+    "has",
+    "ha",
+    "hemos"
+   ],
+   0
+  ],
+  [
+   "¿Alguna vez（ ）estado en España?（你去过西班牙吗）",
+   [
+    "he",
+    "has",
+    "ha",
+    "han"
+   ],
+   1
+  ],
+  [
+   "Ayer（ ）una carta.（昨天我写了一封信——简单过去）",
+   [
+    "escribo",
+    "escribía",
+    "escribí",
+    "he escrito"
+   ],
+   2
+  ],
+  [
+   "El año pasado（ ）a México.（去年我们去了墨西哥）",
+   [
+    "vamos",
+    "íbamos",
+    "hemos ido",
+    "fuimos"
+   ],
+   3
+  ],
+  [
+   "Cuando（ ）pequeño, vivía en Sevilla.（小时候我住在塞维利亚——未完成）",
+   [
+    "soy",
+    "era",
+    "fui",
+    "he sido"
+   ],
+   1
+  ],
+  [
+   "Mientras yo estudiaba, mi hermano（ ）televisión.（我学习时我兄弟在看电视）",
+   [
+    "ve",
+    "vio",
+    "veía",
+    "ha visto"
+   ],
+   2
+  ],
+  [
+   "¿Dónde（ ）el billete?（你在哪买的票——简单过去）",
+   [
+    "compras",
+    "comprabas",
+    "has comprado",
+    "compraste"
+   ],
+   3
+  ],
+  [
+   "El empleado（ ）lo explicó todo.（职员把一切都给我解释了——与格）",
+   [
+    "me",
+    "te",
+    "le",
+    "nos"
+   ],
+   0
+  ],
+  [
+   "Mi casa es（ ）grande que la tuya.（我家比你家大——比较级）",
+   [
+    "más",
+    "menos",
+    "tan",
+    "tanto"
+   ],
+   0
+  ],
+  [
+   "Este libro es（ ）interesante que aquel.（这本书不如那本有趣）",
+   [
+    "más",
+    "menos",
+    "tan",
+    "muy"
+   ],
+   1
+  ],
+  [
+   "Esta tarde（ ）a ir al gimnasio.（今天下午我要去健身房——ir a）",
+   [
+    "voy",
+    "vas",
+    "va",
+    "vamos"
+   ],
+   0
+  ],
+  [
+   "（ ）a llover mañana.（明天要下雨）",
+   [
+    "Voy",
+    "Vas",
+    "Va",
+    "Vamos"
+   ],
+   2
+  ],
+  [
+   "Nosotros ya（ ）terminado el informe.（我们已经完成了报告）",
+   [
+    "he",
+    "has",
+    "ha",
+    "hemos"
+   ],
+   3
+  ],
+  [
+   "Anoche（ ）muy tarde.（昨晚我睡得很晚——简单过去）",
+   [
+    "me acuesto",
+    "me acostaba",
+    "me acosté",
+    "me he acostado"
+   ],
+   2
+  ],
+  [
+   "De niño, siempre（ ）en el parque.（小时候我总是在公园玩——未完成）",
+   [
+    "juego",
+    "jugaba",
+    "jugué",
+    "he jugado"
+   ],
+   1
+  ]
+ ],
+ "reading": [
+  {
+   "title": "El vuelo con retraso",
+   "text": "El vuelo de Lucía a Buenos Aires salía a las tres de la tarde, pero tiene dos horas de retraso por la tormenta. Lucía ha llamado a su hermana para avisarle. Mientras espera, ha comprado un café y ha leído el pronóstico del tiempo: mañana hará sol en Buenos Aires. Por fin, a las cinco, el avión despega.",
+   "questions": [
+    [
+     "¿Por qué tiene retraso el vuelo?",
+     [
+      "Por la tormenta",
+      "Por la niebla",
+      "Por una huelga",
+      "Por el tráfico"
+     ],
+     0
+    ],
+    [
+     "¿Qué ha hecho Lucía mientras esperaba?",
+     [
+      "Ha dormido",
+      "Ha comprado un café y ha leído el pronóstico",
+      "Ha ido a casa",
+      "Ha perdido el equipaje"
+     ],
+     1
+    ],
+    [
+     "¿A qué hora despega el avión?",
+     [
+      "A las tres",
+      "A las cuatro",
+      "A las cinco",
+      "A las seis"
+     ],
+     2
+    ]
+   ]
+  },
+  {
+   "title": "En el médico",
+   "text": "Javier se siente mal: le duele la garganta y tiene fiebre. Ha pedido cita con el médico. En la consulta, el médico le toma la temperatura y le mira la garganta. «Tiene un resfriado», dice. Le receta unas pastillas y le recomienda descansar y beber mucha agua. Javier va a la farmacia y luego se va a casa a descansar.",
+   "questions": [
+    [
+     "¿Qué le duele a Javier?",
+     [
+      "La cabeza",
+      "El estómago",
+      "La garganta",
+      "La espalda"
+     ],
+     2
+    ],
+    [
+     "¿Qué tiene Javier según el médico?",
+     [
+      "La gripe",
+      "Un resfriado",
+      "Una infección",
+      "Una alergia"
+     ],
+     1
+    ],
+    [
+     "¿Qué recomienda el médico?",
+     [
+      "Trabajar más",
+      "Hacer ejercicio",
+      "Tomar el sol",
+      "Descansar y beber mucha agua"
+     ],
+     3
+    ]
+   ]
+  }
+ ],
+ "listening": [
+  [
+   "El vuelo tiene dos horas de retraso.",
+   "¿Qué significa esta frase?",
+   [
+    "航班提前两小时",
+    "航班两小时后起飞",
+    "航班取消了",
+    "航班延误两小时"
+   ],
+   3
+  ],
+  [
+   "He perdido mi maleta.",
+   "¿Qué significa esta frase?",
+   [
+    "我找到了行李箱",
+    "我的行李箱坏了",
+    "我的行李箱很重",
+    "我丢了行李箱"
+   ],
+   3
+  ],
+  [
+   "¿Me puede traer la cuenta, por favor?",
+   "¿Qué significa esta frase?",
+   [
+    "请给我账单好吗",
+    "请给我菜单好吗",
+    "账单太贵了",
+    "我已经付过账了"
+   ],
+   0
+  ],
+  [
+   "Esta camisa me queda pequeña.",
+   "¿Qué significa esta frase?",
+   [
+    "这件衬衫我穿正合适",
+    "这件衬衫我穿太大",
+    "这件衬衫很便宜",
+    "这件衬衫我穿太小"
+   ],
+   3
+  ],
+  [
+   "Me duele la garganta y tengo fiebre.",
+   "¿Qué significa esta frase?",
+   [
+    "我头不疼也不发烧",
+    "我感冒好了",
+    "我喉咙疼还发烧",
+    "我需要量血压"
+   ],
+   2
+  ],
+  [
+   "El médico me ha recetado unas pastillas.",
+   "¿Qué significa esta frase?",
+   [
+    "医生给我打了针",
+    "医生给我开了药片",
+    "我买了药片",
+    "药片吃完了"
+   ],
+   1
+  ],
+  [
+   "Tenemos una reunión a las diez.",
+   "¿Qué significa esta frase?",
+   [
+    "会议十点结束",
+    "会议改到十点",
+    "我们十点有个会议",
+    "十点要迟到了"
+   ],
+   2
+  ],
+  [
+   "Mañana va a llover en toda la ciudad.",
+   "¿Qué significa esta frase?",
+   [
+    "明天全城要下雨",
+    "今天全城在下雨",
+    "明天全城放晴",
+    "雨已经停了"
+   ],
+   0
+  ],
+  [
+   "Necesito abrir una cuenta bancaria.",
+   "¿Qué significa esta frase?",
+   [
+    "我需要取钱",
+    "我需要开一个银行账户",
+    "我的账户被冻结了",
+    "我要还贷款"
+   ],
+   1
+  ],
+  [
+   "El sábado pasado fuimos de excursión a la montaña.",
+   "¿Qué significa esta frase?",
+   [
+    "这周六我们要去爬山",
+    "上周六我们去山里远足了",
+    "我们从没去过山里",
+    "上周六我们在家休息"
+   ],
+   1
+  ]
+ ]
+}
