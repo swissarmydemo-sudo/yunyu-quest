@@ -1,0 +1,547 @@
+{
+ "lang": "es",
+ "day": 120,
+ "level": "B1",
+ "cert": "DELE",
+ "range": "day91-120",
+ "vocab": [
+  [
+   "«la meta» 的意思是？",
+   [
+    "计划",
+    "目标",
+    "梦想",
+    "任务"
+   ],
+   1
+  ],
+  [
+   "«arrepentirse» 的意思是？",
+   [
+    "后悔",
+    "坚持",
+    "放弃",
+    "犹豫"
+   ],
+   0
+  ],
+  [
+   "«la reclamación» 的意思是？",
+   [
+    "投诉",
+    "道歉",
+    "索赔申诉",
+    "补偿"
+   ],
+   2
+  ],
+  [
+   "«exigir» 的意思是？",
+   [
+    "请求",
+    "拒绝",
+    "建议",
+    "要求"
+   ],
+   3
+  ],
+  [
+   "«la compensación» 的意思是？",
+   [
+    "补偿",
+    "损失",
+    "利润",
+    "折扣"
+   ],
+   0
+  ],
+  [
+   "«el compromiso» 的意思是？",
+   [
+    "冲突",
+    "立场",
+    "妥协/承诺",
+    "分歧"
+   ],
+   2
+  ],
+  [
+   "«la perseverancia» 的意思是？",
+   [
+    "天赋",
+    "运气",
+    "成功",
+    "毅力"
+   ],
+   3
+  ],
+  [
+   "«el voluntariado» 的意思是？",
+   [
+    "志愿服务",
+    "捐赠",
+    "社区",
+    "组织"
+   ],
+   0
+  ],
+  [
+   "«la solidaridad» 的意思是？",
+   [
+    "竞争",
+    "团结互助",
+    "冷漠",
+    "差异"
+   ],
+   1
+  ],
+  [
+   "«la huella de carbono» 的意思是？",
+   [
+    "碳足迹",
+    "排放",
+    "污染",
+    "能源"
+   ],
+   0
+  ],
+  [
+   "«el vehículo eléctrico» 的意思是？",
+   [
+    "燃油车",
+    "电动汽车",
+    "自行车",
+    "摩托车"
+   ],
+   1
+  ],
+  [
+   "«la obesidad» 的意思是？",
+   [
+    "糖尿病",
+    "营养不良",
+    "高血压",
+    "肥胖症"
+   ],
+   3
+  ],
+  [
+   "«el inquilino» 的意思是？",
+   [
+    "房东",
+    "房产中介",
+    "租客",
+    "业主"
+   ],
+   2
+  ],
+  [
+   "«la hipoteca» 的意思是？",
+   [
+    "租金",
+    "押金",
+    "房贷",
+    "工资"
+   ],
+   2
+  ],
+  [
+   "«el patrimonio» 的意思是？",
+   [
+    "传统",
+    "财富",
+    "博物馆",
+    "（文化）遗产"
+   ],
+   3
+  ],
+  [
+   "«el ciberacoso» 的意思是？",
+   [
+    "网络安全",
+    "网络霸凌",
+    "虚假信息",
+    "社交网络"
+   ],
+   1
+  ],
+  [
+   "«el seguidor» 的意思是？",
+   [
+    "粉丝",
+    "用户",
+    "主编",
+    "竞争对手"
+   ],
+   0
+  ],
+  [
+   "«la hospitalidad» 的意思是？",
+   [
+    "礼貌",
+    "好客",
+    "偏见",
+    "习俗"
+   ],
+   1
+  ],
+  [
+   "«refutar» 的意思是？",
+   [
+    "支持",
+    "怀疑",
+    "反驳",
+    "总结"
+   ],
+   2
+  ],
+  [
+   "«el emprendedor» 的意思是？",
+   [
+    "员工",
+    "老板",
+    "创业者",
+    "投资人"
+   ],
+   2
+  ]
+ ],
+ "grammar": [
+  [
+   "Mañana（ ）el informe antes de las cinco.（明天五点前我会完成报告——将来时）",
+   [
+    "terminaré",
+    "termino",
+    "terminaba",
+    "terminaría"
+   ],
+   0
+  ],
+  [
+   "Cuando（ ）, habré terminado.（等你到的时候，我将已经完成了——虚拟式）",
+   [
+    "llegas",
+    "llegues",
+    "llegarás",
+    "llegabas"
+   ],
+   1
+  ],
+  [
+   "Es importante que（ ）más agua.（重要的是你要多喝水——虚拟式）",
+   [
+    "bebes",
+    "beberás",
+    "bebías",
+    "bebas"
+   ],
+   3
+  ],
+  [
+   "Se（ ）fumar en este edificio.（这栋楼里禁止吸烟——被动 se）",
+   [
+    "permite",
+    "prohíbe",
+    "recomienda",
+    "dice"
+   ],
+   1
+  ],
+  [
+   "（ ）ayudarles si pudiera.（如果可以的话我会帮他们——条件式）",
+   [
+    "Puedo",
+    "Podré",
+    "Podría",
+    "Podía"
+   ],
+   2
+  ],
+  [
+   "¿Te（ ）cerrar la ventana?（你介意我关窗吗——条件式礼貌）",
+   [
+    "importa",
+    "importaría",
+    "importó",
+    "importará"
+   ],
+   1
+  ],
+  [
+   "No（ ）preocupes.（别担心——否定命令）",
+   [
+    "te",
+    "se",
+    "me",
+    "lo"
+   ],
+   0
+  ],
+  [
+   "（ ）ejercicio todos los días.（每天锻炼——肯定命令）",
+   [
+    "Haz",
+    "Hace",
+    "Haces",
+    "Haciendo"
+   ],
+   0
+  ],
+  [
+   "El autor（ ）novela ganó el premio es joven.（那部小说获奖的作者很年轻——cuyo）",
+   [
+    "que",
+    "quien",
+    "cuyo",
+    "cual"
+   ],
+   2
+  ],
+  [
+   "La mujer（ ）hablé ayer es la jefa.（我昨天跟她说话的那位女士是老板——关系代词）",
+   [
+    "que",
+    "quien",
+    "con quien",
+    "cual"
+   ],
+   2
+  ],
+  [
+   "Antes de la reunión, ya（ ）enviado el correo.（会议前我已经把邮件发了——过去完成时）",
+   [
+    "he",
+    "había",
+    "habrá",
+    "haya"
+   ],
+   1
+  ],
+  [
+   "El año que viene（ ）una nueva sucursal.（明年公司将开一家新分行——将来时）",
+   [
+    "abre",
+    "abría",
+    "abrirá",
+    "abriría"
+   ],
+   2
+  ],
+  [
+   "Se（ ）que la economía mejorará.（据说经济会好转——被动 se）",
+   [
+    "dice",
+    "dijo",
+    "ha dicho",
+    "diciendo"
+   ],
+   0
+  ],
+  [
+   "Si tuviera tiempo,（ ）un curso de cocina.（如果我有时间，我会报个烹饪班——条件式）",
+   [
+    "hago",
+    "haré",
+    "hacía",
+    "haría"
+   ],
+   3
+  ],
+  [
+   "Es increíble que（ ）tan rápido.（他进步这么快真不可思议——虚拟式）",
+   [
+    "avanza",
+    "avanzará",
+    "avanzaba",
+    "avance"
+   ],
+   3
+  ]
+ ],
+ "reading": [
+  {
+   "title": "El envejecimiento de la población",
+   "text": "En muchos países desarrollados, la población está envejeciendo rápidamente: la natalidad baja y la esperanza de vida aumenta. Esto crea un problema serio para el sistema de pensiones, porque cada vez hay menos trabajadores activos y más jubilados. Algunos gobiernos proponen retrasar la edad de jubilación; otros defienden atraer a jóvenes inmigrantes. Lo cierto es que se necesita una solución urgente.",
+   "questions": [
+    [
+     "¿Por qué envejece la población?",
+     [
+      "Porque la natalidad baja y la esperanza de vida aumenta",
+      "Porque emigran los jóvenes",
+      "Porque bajan las pensiones",
+      "Porque hay más trabajo"
+     ],
+     0
+    ],
+    [
+     "¿Qué problema crea el envejecimiento para las pensiones?",
+     [
+      "Que suben demasiado",
+      "Que hay menos trabajadores activos y más jubilados",
+      "Que se pagan tarde",
+      "Que no hay bancos"
+     ],
+     1
+    ],
+    [
+     "¿Qué proponen algunos gobiernos?",
+     [
+      "Bajar la edad de jubilación",
+      "Aumentar la natalidad con premios",
+      "Retrasar la edad de jubilación",
+      "Eliminar las pensiones"
+     ],
+     2
+    ]
+   ]
+  },
+  {
+   "title": "Una carta de solicitud",
+   "text": "Estimados señores: Me dirijo a ustedes para postularme al puesto de coordinador que su empresa ha publicado. Adjunto mi currículum y mi carta de motivación. Tengo cinco años de experiencia laboral en proyectos similares y estoy dispuesto a incorporarme de inmediato. Quedo a su disposición para una entrevista. Atentamente, Diego Martín.",
+   "questions": [
+    [
+     "¿Para qué escribe Diego esta carta?",
+     [
+      "Para quejarse de un producto",
+      "Para postularse a un puesto de trabajo",
+      "Para pedir un préstamo",
+      "Para pedir información sobre un curso"
+     ],
+     1
+    ],
+    [
+     "¿Qué adjunta a la carta?",
+     [
+      "Su título universitario",
+      "Su contrato anterior",
+      "Su currículum y su carta de motivación",
+      "Una recomendación de su jefe"
+     ],
+     2
+    ],
+    [
+     "¿Qué ofrece Diego al final?",
+     [
+      "Trabajar gratis un mes",
+      "Empezar de inmediato y estar disponible para una entrevista",
+      "Un descuento en sus servicios",
+      "Cambiar de ciudad"
+     ],
+     1
+    ]
+   ]
+  }
+ ],
+ "listening": [
+  [
+   "Me he apuntado como voluntario en una ONG.",
+   "¿Qué significa esta frase?",
+   [
+    "我报名成为了一个 NGO 的志愿者",
+    "我给 NGO 捐了款",
+    "我在 NGO 工作",
+    "我退出了 NGO"
+   ],
+   0
+  ],
+  [
+   "Si tuviera dinero, compraría un coche eléctrico.",
+   "¿Qué significa esta frase?",
+   [
+    "我有钱，买了电动汽车",
+    "如果我有钱，我就买一辆电动汽车",
+    "电动汽车太贵了",
+    "我卖了电动汽车"
+   ],
+   1
+  ],
+  [
+   "Es fundamental que protejamos el medio ambiente.",
+   "¿Qué significa esta frase?",
+   [
+    "环境已经变好了",
+    "我们无法保护环境",
+    "保护环境是至关重要的",
+    "环境问题不重要"
+   ],
+   2
+  ],
+  [
+   "El casero ha subido el alquiler otro diez por ciento.",
+   "¿Qué significa esta frase?",
+   [
+    "房东降了百分之十的租金",
+    "房租十年没变",
+    "我要退租了",
+    "房东又把租金涨了百分之十"
+   ],
+   3
+  ],
+  [
+   "No estoy de acuerdo con tu punto de vista.",
+   "¿Qué significa esta frase?",
+   [
+    "我同意你的观点",
+    "我没听清你的观点",
+    "我不同意你的观点",
+    "请再说一遍你的观点"
+   ],
+   2
+  ],
+  [
+   "Adjunto mi currículum a este correo.",
+   "¿Qué significa esta frase?",
+   [
+    "我在这封邮件里附上了我的简历",
+    "我收到了你的简历",
+    "我的简历写完了",
+    "邮件主题是简历"
+   ],
+   0
+  ],
+  [
+   "Se recomienda hacer ejercicio con moderación.",
+   "¿Qué significa esta frase?",
+   [
+    "建议高强度锻炼",
+    "建议适度锻炼",
+    "不建议锻炼",
+    "锻炼没有用"
+   ],
+   1
+  ],
+  [
+   "Ojalá me concedan la beca.",
+   "¿Qué significa esta frase?",
+   [
+    "我拿到了奖学金",
+    "奖学金很少",
+    "但愿他们给我奖学金",
+    "我放弃了奖学金"
+   ],
+   2
+  ],
+  [
+   "La esperanza de vida ha aumentado mucho.",
+   "¿Qué significa esta frase?",
+   [
+    "预期寿命大幅提高了",
+    "出生率大幅提高了",
+    "死亡率大幅提高了",
+    "人们不再长寿"
+   ],
+   0
+  ],
+  [
+   "Habría terminado antes si hubiera empezado temprano.",
+   "¿Qué significa esta frase?",
+   [
+    "我很早就开始了",
+    "我按时完成了",
+    "我还没开始",
+    "如果早点开始我早就完成了"
+   ],
+   3
+  ]
+ ]
+}
