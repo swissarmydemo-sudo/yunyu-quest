@@ -353,13 +353,14 @@ h1 small{margin-top:5px;letter-spacing:.2px}
       <h2 style="margin-bottom:12px">⚙️ 数据管理</h2>
       <p style="color:var(--dim);font-size:13px;margin-bottom:10px">进度与积分存本机（localStorage），登录后同步到云端。内容随课程逐课续载。清除不可恢复。</p>
       <p id="syncStat" style="color:var(--dim);font-size:12px;margin-bottom:6px">☁️ 云端同步：未登录（数据存本机）</p>
-      <p style="color:var(--dim);font-size:12px">语之境界 <b>v2.9.0</b> · 注册登录 · 云端进度 · 记忆曲线复习 · 错题本 · 生词本 · 发音跟读 · 打卡日历 · PWA可安装</p>
+      <p style="color:var(--dim);font-size:12px">语之境界 <b>v2.9.1</b> · 注册登录 · 云端进度 · 记忆曲线复习 · 错题本 · 生词本 · 发音跟读 · 打卡日历 · PWA可安装</p>
       <button class="btn ghost" id="resetBtn" style="margin-top:10px">🗑️ 重置所有进度</button>
     </div>
     <div class="card">
       <h2 style="margin-bottom:4px">📜 版本历史</h2>
       <div class="vlog">
-        <div class="vrow"><div class="vbadge">v2.9.0</div><div class="vdate">12-21</div><div class="vtxt"><b>间隔旧词题（记忆曲线）</b><br>每课新增 3 道 🔁 旧词题：按 1/3/7/15/30 天到期取词，考「中文义 → 外语说法」，题干标注几天前学过；四语各 454 题。同时 ja/ko/fr/es 词形重复与中文义重复全部清零（fr 180 / es 119 已换新词）</div></div>
+        <div class="vrow"><div class="vbadge">v2.9.1</div><div class="vdate">12-21</div><div class="vtxt"><b>内容拆包 · 首屏瘦身</b><br>四语题库从单文件内联（3.7MB）拆成 data_ja/ko/fr/es.json 按需加载：进站只下 103KB，选中哪门语言才拉那一份，看进度/词汇页时再补其余三份</div></div>
+        <div class="vrow"><div class="vbadge">v2.9.0</div><div class="vdate">12-21</div><div class="vtxt"><b>间隔旧词题 + 干扰项收紧 + 主动回忆</b><br>每课 3 道 🔁 到期旧词题（1/3/7/15/30 天）；干扰项只从当天或已学词里出；每课补 3 道句子填空 + 2 道整句翻译；ja 读音统一为假名（原 883 条罗马字，含 15 条混进的韩语罗马字已改正）、ko 读音统一小写罗马字</div></div>
         <div class="vrow"><div class="vbadge">v2.8.1</div><div class="vdate">12-21</div><div class="vtxt"><b>词量补齐</b><br>ja / ko 每课 10 词 → 15 词；fr / es 早期 30 课也补到 15 词，四语 155 课现在最少 15 词</div></div>
         <div class="vrow"><div class="vbadge">v2.8.0</div><div class="vdate">12-21</div><div class="vtxt"><b>每课加一篇成段短文</b><br>新增「✦ 本课短文」：一篇贴合当天主题与语法点的成段课文（可🔊朗读、可展开中文译文）+ 3 道理解题（进闯关、也进复习抽查）</div></div>
         <div class="vrow"><div class="vbadge">v2.7.2</div><div class="vdate">12-21</div><div class="vtxt"><b>✍️ 句子填空练习</b><br>学习页新增「句子填空」：用当天单词挖空当天句子 / 情景对话 / 语法例句，4 选 1 补回空处，练"词在句子里怎么用"；挖空不覆盖整句，无合适空的课自动隐藏</div></div>
