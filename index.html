@@ -119,6 +119,15 @@ h1 small{color:var(--dim);font-weight:400;letter-spacing:0;font-size:12px;displa
 .today-row .tname{font-weight:700;min-width:64px}
 .today-row .tmeta{flex:1;color:var(--dim);font-size:12px;line-height:1.5}
 .today-row .tgo{padding:7px 12px;border-radius:10px;border:1px solid var(--accent);background:transparent;color:var(--accent);font-size:13px;font-weight:700;cursor:pointer;white-space:nowrap}
+.drill-item{border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin:8px 0;background:color-mix(in oklab,var(--accent) 6%,var(--card))}
+.drill-line{font-size:16px;font-weight:600;line-height:1.6}
+.drill-slot{display:inline-block;min-width:52px;text-align:center;border-bottom:2px dashed var(--accent);color:var(--accent);margin:0 2px}
+.drill-zh{color:var(--dim);font-size:12px;margin-top:2px}
+.drill-chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.drill-chip{padding:6px 10px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--txt);font-size:13px;cursor:pointer}
+.drill-chip.on{border-color:var(--accent);color:var(--accent);font-weight:700}
+.drill-out{margin-top:8px;font-size:14px;font-weight:600;color:var(--ok)}
+.drill-mean{color:var(--dim);font-weight:400;font-size:12px}
 
 /* ===== 视觉升级 v2 · 玻璃拟态 + 光影层次 ===== */
 :root{
@@ -440,7 +449,7 @@ function certOf(l,d){const dd=CK[l]&&CK[l].days&&CK[l].days[String(d)];return (d
 /* ---------- 题库(随课程持续补充; 已核对的课才进) ---------- */
 /* 每课: {words:[[词,读法?,义]...], phrases:[[文本,义]...], sent:[[句,义]...], quiz:[[题,选项,答案idx]...]} */
 const CK = {};
-const LANG_META = {"ver":"ae557a0c","langs":{"ja":{"name":"日本語","voice":"ja-JP","days":155},"ko":{"name":"한국어","voice":"ko-KR","days":155},"fr":{"name":"Français","voice":"fr-FR","days":155},"es":{"name":"Español","voice":"es-ES","days":155}}};
+const LANG_META = {"ver":"79f1c755","langs":{"ja":{"name":"日本語","voice":"ja-JP","days":155},"ko":{"name":"한국어","voice":"ko-KR","days":155},"fr":{"name":"Français","voice":"fr-FR","days":155},"es":{"name":"Español","voice":"es-ES","days":155}}};
 /* ---------- 按语言懒加载(2026-12-21 v2.9.1): 数据拆成 data_<lang>.json ---------- */
 const _ckPending={};
 function ensureLang(l){
@@ -705,6 +714,33 @@ function _renderChain(card){
   if(lastDay<MAXDAY)card.appendChild(el("div","study-note",`📖 第${lastDay+1}课起随课程逐日续载…`));
 }
 /* 学习词条行: 文本/读法/释义 + 🔊 + 🎤跟读 + ⭐收藏 */
+function drillNode(dr,lang){
+  const wrap=el("div","drill-item");
+  const tpl=String(dr.t||"");
+  const parts=tpl.split(/[_＿]{2,}/);
+  const line=el("div","drill-line");
+  const slot=el("span","drill-slot","＿＿");
+  parts.forEach((p,i)=>{if(p)line.appendChild(document.createTextNode(p));if(i<parts.length-1)line.appendChild(slot)});
+  wrap.appendChild(line);
+  if(dr.zh)wrap.appendChild(el("div","drill-zh",dr.zh));
+  const chips=el("div","drill-chips");
+  (dr.f||[]).forEach(f=>{
+    const w=Array.isArray(f)?f[0]:String(f), m=Array.isArray(f)?(f[1]||""):"";
+    const c=el("button","drill-chip",w);
+    c.onclick=()=>{
+      chips.querySelectorAll(".drill-chip").forEach(x=>x.classList.remove("on"));
+      c.classList.add("on");slot.textContent=w;
+      const prev=wrap.querySelector(".drill-out");if(prev)prev.remove();
+      const out=el("div","drill-out",tpl.replace(/[_＿]{2,}/,w));
+      if(m)out.appendChild(el("span","drill-mean","　"+m));
+      wrap.appendChild(out);
+      try{speak(tpl.replace(/[_＿]{2,}/,w),lang.voice)}catch(e){}
+    };
+    chips.appendChild(c);
+  });
+  wrap.appendChild(chips);
+  return wrap;
+}
 function studyRow(text,read,mean,lang){
   const it=el("div","study-item");
   const body=el("div","si-body",`<span class="w">${text}</span>${read?`<span class="r">${read}</span>`:""}<span class="m">${mean||""}</span>`);
@@ -780,6 +816,11 @@ function _openLevel(d){
   if((day.recycle||[]).length){
     st.appendChild(el("div","study-sec","🔁 旧词回环 · 前几课的词再遇见一次"));
     day.recycle.forEach(x=>st.appendChild(studyRow(x[0],"",x[1],lang)));
+  }
+  /* v3.1.0: 🔁 句型替换 —— 当天语法框架 + 当天词表，点词换句 */
+  if((day.drill||[]).length){
+    st.appendChild(el("div","study-sec","🔁 句型替换 · 换个词再说一遍"));
+    day.drill.forEach(dr=>st.appendChild(drillNode(dr,lang)));
   }
   st.appendChild(el("div","study-note","点🔊跟读几遍，然后进入闯关考这一课 👇"));
   const b=el("div","btns");
