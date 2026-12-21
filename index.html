@@ -353,12 +353,13 @@ h1 small{margin-top:5px;letter-spacing:.2px}
       <h2 style="margin-bottom:12px">⚙️ 数据管理</h2>
       <p style="color:var(--dim);font-size:13px;margin-bottom:10px">进度与积分存本机（localStorage），登录后同步到云端。内容随课程逐课续载。清除不可恢复。</p>
       <p id="syncStat" style="color:var(--dim);font-size:12px;margin-bottom:6px">☁️ 云端同步：未登录（数据存本机）</p>
-      <p style="color:var(--dim);font-size:12px">语之境界 <b>v2.7.1</b> · 注册登录 · 云端进度 · 记忆曲线复习 · 错题本 · 生词本 · 发音跟读 · 打卡日历 · PWA可安装</p>
+      <p style="color:var(--dim);font-size:12px">语之境界 <b>v2.7.2</b> · 注册登录 · 云端进度 · 记忆曲线复习 · 错题本 · 生词本 · 发音跟读 · 打卡日历 · PWA可安装</p>
       <button class="btn ghost" id="resetBtn" style="margin-top:10px">🗑️ 重置所有进度</button>
     </div>
     <div class="card">
       <h2 style="margin-bottom:4px">📜 版本历史</h2>
       <div class="vlog">
+        <div class="vrow"><div class="vbadge">v2.7.2</div><div class="vdate">12-21</div><div class="vtxt"><b>✍️ 句子填空练习</b><br>学习页新增「句子填空」：用当天单词挖空当天句子 / 情景对话 / 语法例句，4 选 1 补回空处，练"词在句子里怎么用"；挖空不覆盖整句，无合适空的课自动隐藏</div></div>
         <div class="vrow"><div class="vbadge">v2.7.1</div><div class="vdate">12-21</div><div class="vtxt"><b>对话与例句进闯关</b><br>闯关新增两类题：🔊 听对话选含义（每课抽 2 句）+ 看中文选例句（每课抽 2 句）；复习抽查也一并纳入。无 dlg/gnote 的老课自动跳过</div></div>
         <div class="vrow"><div class="vbadge">v2.7.0</div><div class="vdate">12-21</div><div class="vtxt"><b>课程加厚：语法讲解 + 情景对话</b><br>学习页新增「✦ 语法讲解」（中文讲清构成/用法/易错点 + 2~3 例句）与「✦ 情景对话」（6 轮对话，带🔊朗读）；四语先上 day1，其余每晚自动补 5 天/语</div></div>
         <div class="vrow"><div class="vbadge">v2.6.3</div><div class="vdate">12-21</div><div class="vtxt"><b>课名补全 + 两条内容队列</b><br>fr/es 共 12 天课名为空或占位(day37)：机场与登机 / 在餐厅 / 购物 / 看医生 / 办公室与会议 / 天气<br>上线 ja/ko 加词队列(旧课补到 15 词) 与去重队列(词形+中文义重复)</div></div>
@@ -486,7 +487,7 @@ function todayKey(){const d=new Date();return d.getFullYear()+"-"+String(d.getMo
 function bumpHist(k,v){const t=todayKey();const h=S.hist||(S.hist={});const c=h[t]||(h[t]={l:0,r:0,c:0,a:0,ok:0});c[k]=(c[k]||0)+v;const ks=Object.keys(h);if(ks.length>90)ks.sort().slice(0,ks.length-90).forEach(x=>delete h[x])}
 function bumpCal(){const t=todayKey();S.cal||(S.cal={});S.cal[t]=(S.cal[t]||0)+1}
 function wrongKeyOf(it){return String(it.f||it.q||it.tts||it.t||"")}
-function addWrong(it){if(!it)return;const w=S.wrong||(S.wrong={});const L=w[PLAY.lang]||(w[PLAY.lang]={});const k=wrongKeyOf(it);const rec=L[k];if(rec){rec.n++;rec.ok=0;rec.ts=Date.now()}else{const ks=Object.keys(L);if(ks.length>=150){ks.sort((a,b)=>(L[a].ts||0)-(L[b].ts||0)).slice(0,ks.length-149).forEach(x=>delete L[x])}L[k]={it:{type:it.type,f:it.f,t:it.t,read:it.read,tts:it.tts,q:it.q,o:it.o,a:it.a,src:it.src},n:1,ok:0,ts:Date.now()}};save()}
+function addWrong(it){if(!it||it.type==="cloze")return;const w=S.wrong||(S.wrong={});const L=w[PLAY.lang]||(w[PLAY.lang]={});const k=wrongKeyOf(it);const rec=L[k];if(rec){rec.n++;rec.ok=0;rec.ts=Date.now()}else{const ks=Object.keys(L);if(ks.length>=150){ks.sort((a,b)=>(L[a].ts||0)-(L[b].ts||0)).slice(0,ks.length-149).forEach(x=>delete L[x])}L[k]={it:{type:it.type,f:it.f,t:it.t,read:it.read,tts:it.tts,q:it.q,o:it.o,a:it.a,src:it.src},n:1,ok:0,ts:Date.now()}};save()}
 function wrongCorrect(it){const w=S.wrong||{};const L=w[PLAY.lang];if(!L)return;const k=wrongKeyOf(it);const rec=L[k];if(!rec)return;rec.ok=(rec.ok||0)+1;if(rec.ok>=2){delete L[k];if(PLAY)PLAY._cleared=(PLAY._cleared||0)+1}save()}
 function toggleStar(lang,text,read,mean){const st=S.star||(S.star={});const L=st[lang]||(st[lang]={});const k=String(text);if(L[k])delete L[k];else L[k]={f:text,read:read||"",t:mean||"",ts:Date.now()};save()}
 function isStarred(lang,text){const L=(S.star||{})[lang];return !!(L&&L[String(text)])}
@@ -680,8 +681,10 @@ function _openLevel(d){
   st.appendChild(el("div","study-note","点🔊跟读几遍，然后进入闯关考这一课 👇"));
   const b=el("div","btns");
   const go=el("button","btn gold","▶ 开始闯关（考本课）");go.onclick=()=>startGate(d);
-  const bk=el("button","btn ghost","返回关卡");bk.onclick=()=>{donePlay();renderChain()};
   b.appendChild(go);
+  const cz=buildCloze(day);
+  if(cz.length>=3){const cb=el("button","btn","✍️ 句子填空（"+Math.min(8,cz.length)+" 题）");cb.onclick=()=>startCloze(d);b.appendChild(cb)}
+  const bk=el("button","btn ghost","返回关卡");bk.onclick=()=>{donePlay();renderChain()};
   if(d%30===0){const mk=el("button","btn","🎓 考级模拟卷");mk.onclick=()=>startMock(d);b.appendChild(mk)}
   b.appendChild(bk);st.appendChild(b);
 }
@@ -747,6 +750,48 @@ function startReview(){
   $("qscore").textContent=`0✓ / ${PLAY.items.length}`;
   renderGateQ();
 }
+/* —— ✍️ 句子填空(cloze, v2.7.2): 用当天单词挖空当天句子/对话/语法例句 —— */
+function buildCloze(day){
+  const words=(day.words||[]).filter(w=>w[0]&&w[2]);
+  const sents=[];
+  (day.sent||[]).forEach(x=>{if(x[0]&&x[1])sents.push([x[0],x[1]])});
+  (day.dlg||[]).forEach(x=>{if(x[1]&&x[2])sents.push([x[1],x[2]])});
+  (((day.gnote||{}).ex)||[]).forEach(x=>{if(x[0]&&x[1])sents.push([x[0],x[1]])});
+  const out=[];const seen={};
+  sents.forEach(([f,t])=>{
+    let hit=null;
+    words.forEach(w=>{
+      const wd=w[0];let idx=-1;
+      if(/[A-Za-z\u00c0-\u024f]/.test(wd)){          /* 拉丁字母: 要求词边界, 防 est 命中 geste */
+        try{const re=new RegExp("(^|[^A-Za-z\u00c0-\u024f])"+wd.replace(/[.*+?^${}()|[\]\\]/g,"\\$&")+"($|[^A-Za-z\u00c0-\u024f])");const m=re.exec(f);if(m)idx=m.index+(m[1]||"").length}catch(e){}
+      }else{idx=f.indexOf(wd)}
+      if(idx>=0&&(!hit||wd.length>hit[0].length))hit=[wd,idx];
+    });
+    if(!hit)return;
+    if(hit[0].length>=f.length*0.6)return;      /* 挖空不能盖住大半句, 否则没语境可言 */
+    const blank=f.slice(0,hit[1])+"＿＿＿"+f.slice(hit[1]+hit[0].length);
+    if(seen[blank])return;seen[blank]=1;
+    out.push({type:"cloze",f:blank,t:t,w:hit[0],_ans:hit[0],opts:null});
+  });
+  return out;
+}
+function startCloze(d){
+  const lang=CK[VIEW.lang];const day=lang.days[String(d)];
+  const items=pickN(buildCloze(day),8);
+  if(!items.length)return;
+  const wpool=day.words.map(w=>w[0]).filter(Boolean);
+  items.forEach(it=>{
+    const near=wpool.filter(x=>x!==it.w);
+    const far=distractorPool(VIEW.lang,true);
+    const cands=[];near.forEach(x=>{if(!cands.includes(x))cands.push(x)});
+    far.forEach(x=>{if(!cands.includes(x))cands.push(x)});
+    it.opts=[it.w,...pickN(cands.filter(x=>x!==it.w),3)];
+  });
+  $("tab-home").classList.add("hidden");$("playArea").classList.remove("hidden");
+  $("qhead").textContent=`${lang.name} · 第${d}课 · ✍️ 句子填空`;$("qscore").style.display="";
+  PLAY={lang:VIEW.lang,day:d,cloze:true,items,idx:0,right:0};
+  renderGateQ();
+}
 function distractorPool(lang,wantForeign){
   /* wantForeign=true → 答案要选外语词(韩/日/法/西)时干扰项也用外语词; false → 用中文释义 */
   const pool=[];const days=CK[lang].days;
@@ -797,6 +842,14 @@ function renderGateQ(){
     const grid=el("div","opt-grid");
     shuffle([it.f,...pickN(pool.filter(x=>x!==it.f),3)]).forEach(o=>{const b=el("div","opt",o);b.onclick=()=>pick(b,o===it.f,it);grid.appendChild(b)});
     st.appendChild(grid);
+  }else if(it.type==="cloze"){
+    st.appendChild(el("div","prompt",'<span class="hint">✍️ 选出最适合填入空处的词</span>'));
+    st.appendChild(el("div","card "+PLAY.lang,it.f.replace("＿＿＿",'<b style="color:var(--accent)">＿＿＿</b>')));
+    st.appendChild(el("div","hint",it.t));
+    it._ans=it.w;
+    const grid=el("div","opt-grid");
+    shuffle(it.opts.slice()).forEach(o=>{const b=el("div","opt",o);b.onclick=()=>pick(b,o===it.w,it);grid.appendChild(b)});
+    st.appendChild(grid);
   }else if(it.type==="mocklisten"){
     st.appendChild(el("div","prompt",'<span class="hint">🔊 听音频，选出答案</span>'));
     const row=el("div","row-between");const tt=el("button","tts-btn","🔊");tt.onclick=()=>speak(it.tts,lang.voice);row.appendChild(tt);st.appendChild(row);
@@ -829,6 +882,7 @@ function pick(dom,correct,it){
 function next(ok){if(ok)PLAY.right++;PLAY.idx++;if(PLAY.idx>=PLAY.items.length)return finish();renderGateQ()}
 function finish(){
   if(PLAY.mock)return finishMock();
+  if(PLAY.cloze)return finishCloze();
   if(PLAY.review)return finishReview();
   const total=PLAY.items.length,rate=PLAY.right/total;
   const passed=rate>=0.6,earned=Math.round(18*(0.6+rate))+3;
@@ -844,6 +898,20 @@ function finish(){
   const b=el("div","btns");
   const r1=el("button","btn "+(passed?"ghost":"gold"),passed?"再闯一次":"重学本课");r1.onclick=()=>passed?openLevel(PLAY.day):openLevel(PLAY.day);
   const r2=el("button","btn gold","返回关卡");r2.onclick=()=>{donePlay();renderChain()};
+  b.appendChild(r1);b.appendChild(r2);st.appendChild(b);
+  fmtCoins();renderBadge();setTimeout(showRewards,300);
+}
+function finishCloze(){
+  const total=PLAY.items.length,rate=PLAY.right/total;
+  const earned=Math.round(8*(0.5+rate));
+  S.coins+=earned;S.total+=earned;bumpHist("c",earned);bumpCal();save();
+  REWARDQ=[["✍️ 句子填空完成!",`${Math.round(rate*100)}% · +${earned}🪙`]];
+  const st=$("qStage");st.innerHTML="";
+  st.appendChild(el("div","prompt",rate>=0.8?"🎯 语感不错!":"📖 再练一轮",0));
+  st.appendChild(el("div","card",`<b>${Math.round(rate*100)}%</b> 正确率 · ✔ ${PLAY.right}/${total} · 🪙 +${earned}<br><span style="font-size:12px;color:var(--dim)">填空练的是"词在句子里怎么用"，比背单词更接近真实表达</span>`,0));
+  const b=el("div","btns");
+  const r1=el("button","btn ghost","再来一轮");r1.onclick=()=>startCloze(PLAY.day);
+  const r2=el("button","btn gold","返回本课");r2.onclick=()=>openLevel(PLAY.day);
   b.appendChild(r1);b.appendChild(r2);st.appendChild(b);
   fmtCoins();renderBadge();setTimeout(showRewards,300);
 }
