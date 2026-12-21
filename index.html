@@ -428,7 +428,7 @@ function certOf(l,d){const dd=CK[l]&&CK[l].days&&CK[l].days[String(d)];return (d
 /* ---------- 题库(随课程持续补充; 已核对的课才进) ---------- */
 /* 每课: {words:[[词,读法?,义]...], phrases:[[文本,义]...], sent:[[句,义]...], quiz:[[题,选项,答案idx]...]} */
 const CK = {};
-const LANG_META = {"ver":"1db62e98","langs":{"ja":{"name":"日本語","voice":"ja-JP","days":155},"ko":{"name":"한국어","voice":"ko-KR","days":155},"fr":{"name":"Français","voice":"fr-FR","days":155},"es":{"name":"Español","voice":"es-ES","days":155}}};
+const LANG_META = {"ver":"a4ff273f","langs":{"ja":{"name":"日本語","voice":"ja-JP","days":155},"ko":{"name":"한국어","voice":"ko-KR","days":155},"fr":{"name":"Français","voice":"fr-FR","days":155},"es":{"name":"Español","voice":"es-ES","days":155}}};
 /* ---------- 按语言懒加载(2026-12-21 v2.9.1): 数据拆成 data_<lang>.json ---------- */
 const _ckPending={};
 function ensureLang(l){
@@ -678,7 +678,7 @@ function _openLevel(d){
   const day=CK[VIEW.lang].days[String(d)];
   st.appendChild(el("div","prompt","📖 先学习 · 本课内容",0));
   if(day.level||day.grammar){st.appendChild(el("div","study-note",`${day.cert?`🎓 目标考级 ${day.cert} · `:""}${day.level||""}${day.grammar?`　📐 语法点：${day.grammar}`:""}`))}
-  if(day.words.length){st.appendChild(el("div","study-sec","✦ 本课单词"));day.words.forEach(w=>st.appendChild(studyRow(w[0],w[1],w[2],lang)))}
+  if(day.words.length){st.appendChild(el("div","study-sec","✦ 本课单词"));day.words.forEach(w=>st.appendChild(studyRow(w[0],w[3]?`${w[1]}（${w[3]}）`:w[1],w[2],lang)))}
   if(day.phrases.length){st.appendChild(el("div","study-sec","✦ 本课短语 / 听力"));day.phrases.forEach(w=>st.appendChild(studyRow(w[0],"",w[1],lang)))}
   if(day.sent.length){st.appendChild(el("div","study-sec","✦ 本课句子"));day.sent.forEach(w=>st.appendChild(studyRow(w[0],"",w[1],lang)))}
   /* v2.8.0: 本课短文(成段课文 + 译文 + 理解题) */
@@ -1190,7 +1190,7 @@ $("quitBtn").onclick=()=>{donePlay();renderChain()};
 document.querySelectorAll("#navTabs button").forEach(b=>b.onclick=()=>showTab(b.dataset.tab));
 $("resetBtn").onclick=async()=>{if(confirm("确定重置所有进度？")){localStorage.removeItem(SKEY);S=defaultState();save();if(DBUSER&&DB){try{await DB.from("progress").delete().eq("id",DBUSER.id)}catch(e){}}renderBadge();fmtCoins();gotoLang();toast("已重置")}};
 async function showTab(t){document.querySelectorAll(".nav-tab button").forEach(b=>b.classList.toggle("on",b.dataset.tab===t));["home","stats","rewards","vocab","reset"].forEach(x=>$("tab-"+x).classList.toggle("hidden",x!==t));if(t==="stats"||t==="rewards"||t==="vocab"){const box=$({stats:"statsBody",rewards:"rewardsBody",vocab:"vocabBody"}[t]);if(box&&!Object.keys(CK).length)box.innerHTML='<div style="padding:20px;color:var(--dim)">载入中…</div>';try{await ensureAll()}catch(e){if(box)box.innerHTML='<div style="padding:20px">⚠️ 内容加载失败，请检查网络后重试</div>';return}}if(t==="stats")renderStats();if(t==="rewards")renderRewards();if(t==="vocab")renderVocab();if(t==="reset")updSyncStat()}
-async function init(){initClient();bindAuth();if(DB){try{const{data:{session}}=await DB.auth.getSession();await applySession(session);DB.auth.onAuthStateChange((ev,s)=>{if(ev==="SIGNED_IN"||ev==="USER_UPDATED")applySession(s);if(ev==="SIGNED_OUT")applySession(null)})}catch(e){}}fmtCoins();renderBadge();gotoLang();if("serviceWorker" in navigator){try{navigator.serviceWorker.register("sw.js")}catch(e){}}}
+async function init(){initClient();bindAuth();if(DB){try{const{data:{session}}=await DB.auth.getSession();await applySession(session);DB.auth.onAuthStateChange((ev,s)=>{if(ev==="SIGNED_IN"||ev==="USER_UPDATED")applySession(s);if(ev==="SIGNED_OUT")applySession(null)})}catch(e){}}fmtCoins();renderBadge();gotoLang();if("serviceWorker" in navigator){try{navigator.serviceWorker.register("sw.js")}catch(e){}}/* 空闲时把四语内容预取进 SW 缓存, 这样离线也能切语言(2026-12-21) */setTimeout(()=>{try{ensureAll().catch(()=>{})}catch(e){}},3500)}
 document.addEventListener("DOMContentLoaded",init);
 </script>
 
