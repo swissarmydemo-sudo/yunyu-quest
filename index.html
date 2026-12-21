@@ -353,12 +353,13 @@ h1 small{margin-top:5px;letter-spacing:.2px}
       <h2 style="margin-bottom:12px">⚙️ 数据管理</h2>
       <p style="color:var(--dim);font-size:13px;margin-bottom:10px">进度与积分存本机（localStorage），登录后同步到云端。内容随课程逐课续载。清除不可恢复。</p>
       <p id="syncStat" style="color:var(--dim);font-size:12px;margin-bottom:6px">☁️ 云端同步：未登录（数据存本机）</p>
-      <p style="color:var(--dim);font-size:12px">语之境界 <b>v2.5.4</b> · 注册登录 · 云端进度 · 记忆曲线复习 · 错题本 · 生词本 · 发音跟读 · 打卡日历 · PWA可安装</p>
+      <p style="color:var(--dim);font-size:12px">语之境界 <b>v2.6.2</b> · 注册登录 · 云端进度 · 记忆曲线复习 · 错题本 · 生词本 · 发音跟读 · 打卡日历 · PWA可安装</p>
       <button class="btn ghost" id="resetBtn" style="margin-top:10px">🗑️ 重置所有进度</button>
     </div>
     <div class="card">
       <h2 style="margin-bottom:4px">📜 版本历史</h2>
       <div class="vlog">
+        <div class="vrow"><div class="vbadge">v2.6.2</div><div class="vdate">12-21</div><div class="vtxt"><b>内容质量三修</b><br>ja 读音补齐 324 条（原来空着：纯假名词直接回填、含汉字的用假名读音补上，含语法条目）· 修掉 1 道辨音题混进「掃除 そうじ sōji」的脏选项 · ja/ko 重复词换新队列上线（ja 13.1%/ko 9.4% 词与前课重复，每晚换一批）</div></div>
         <div class="vrow"><div class="vbadge">v2.6.1</div><div class="vdate">12-19</div><div class="vtxt"><b>主题跟随系统修复</b><br>选了「跟随系统」后系统换深浅色不再跟着变（旧代码只判 localStorage 为空，存了 system 就当锁定）· 补 addListener 兜底 / 回前台补查 / head 内先定主题防闪</div></div>
         <div class="vrow"><div class="vbadge">v2.6.0</div><div class="vdate">12-19</div><div class="vtxt"><b>电脑版适配</b><br>≥1180px：左侧竖排导航（闯关/进度/奖励/词汇/设置）+ 右侧宽主区（1040px）；手机与平板保持原单列</div></div>
         <div class="vrow"><div class="vbadge">v2.5.4</div><div class="vdate">11-29</div><div class="vtxt"><b>关卡打不开(白屏)修复</b><br>openLevel 里误用未初始化的 PLAY.lang 取课名/考级 → 一点关卡就抛错白屏 → 改用 VIEW.lang, 并给关卡加载加兜底提示</div></div>
