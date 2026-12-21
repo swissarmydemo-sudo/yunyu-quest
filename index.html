@@ -353,12 +353,13 @@ h1 small{margin-top:5px;letter-spacing:.2px}
       <h2 style="margin-bottom:12px">⚙️ 数据管理</h2>
       <p style="color:var(--dim);font-size:13px;margin-bottom:10px">进度与积分存本机（localStorage），登录后同步到云端。内容随课程逐课续载。清除不可恢复。</p>
       <p id="syncStat" style="color:var(--dim);font-size:12px;margin-bottom:6px">☁️ 云端同步：未登录（数据存本机）</p>
-      <p style="color:var(--dim);font-size:12px">语之境界 <b>v2.7.0</b> · 注册登录 · 云端进度 · 记忆曲线复习 · 错题本 · 生词本 · 发音跟读 · 打卡日历 · PWA可安装</p>
+      <p style="color:var(--dim);font-size:12px">语之境界 <b>v2.7.1</b> · 注册登录 · 云端进度 · 记忆曲线复习 · 错题本 · 生词本 · 发音跟读 · 打卡日历 · PWA可安装</p>
       <button class="btn ghost" id="resetBtn" style="margin-top:10px">🗑️ 重置所有进度</button>
     </div>
     <div class="card">
       <h2 style="margin-bottom:4px">📜 版本历史</h2>
       <div class="vlog">
+        <div class="vrow"><div class="vbadge">v2.7.1</div><div class="vdate">12-21</div><div class="vtxt"><b>对话与例句进闯关</b><br>闯关新增两类题：🔊 听对话选含义（每课抽 2 句）+ 看中文选例句（每课抽 2 句）；复习抽查也一并纳入。无 dlg/gnote 的老课自动跳过</div></div>
         <div class="vrow"><div class="vbadge">v2.7.0</div><div class="vdate">12-21</div><div class="vtxt"><b>课程加厚：语法讲解 + 情景对话</b><br>学习页新增「✦ 语法讲解」（中文讲清构成/用法/易错点 + 2~3 例句）与「✦ 情景对话」（6 轮对话，带🔊朗读）；四语先上 day1，其余每晚自动补 5 天/语</div></div>
         <div class="vrow"><div class="vbadge">v2.6.3</div><div class="vdate">12-21</div><div class="vtxt"><b>课名补全 + 两条内容队列</b><br>fr/es 共 12 天课名为空或占位(day37)：机场与登机 / 在餐厅 / 购物 / 看医生 / 办公室与会议 / 天气<br>上线 ja/ko 加词队列(旧课补到 15 词) 与去重队列(词形+中文义重复)</div></div>
         <div class="vrow"><div class="vbadge">v2.6.2</div><div class="vdate">12-21</div><div class="vtxt"><b>内容质量三修</b><br>ja 读音补齐 324 条（原来空着：纯假名词直接回填、含汉字的用假名读音补上，含语法条目）· 修掉 1 道辨音题混进「掃除 そうじ sōji」的脏选项 · ja/ko 重复词换新队列上线（ja 13.1%/ko 9.4% 词与前课重复，每晚换一批）</div></div>
@@ -721,6 +722,9 @@ function startGate(d){
   day.phrases.forEach(w=>items.push({type:"listen",tts:w[0],t:w[1]}));
   day.sent.forEach(w=>items.push({type:"squiz",q:w[0],t:w[1]}));
   day.quiz.forEach(w=>items.push({type:"quiz",q:w[0],o:w[1],a:w[2]}));
+  /* v2.7.1: 情景对话/语法例句也进闯关(每课各抽 2 题, 没有该字段的老课自动跳过) */
+  if((day.dlg||[]).length){pickN(day.dlg.filter(x=>x[1]&&x[2]),2).forEach(x=>items.push({type:"dlgq",tts:x[1],t:x[2]}))}
+  if(day.gnote&&(day.gnote.ex||[]).length){pickN(day.gnote.ex.filter(x=>x[0]&&x[1]),2).forEach(x=>items.push({type:"exq",f:x[0],t:x[1]}))}
   PLAY={lang:VIEW.lang,day:d,items:shuffle(items),idx:0,right:0};
   $("qscore").style.display="";
   renderGateQ();
@@ -736,6 +740,8 @@ function startReview(){
     day.phrases.forEach(w=>pool.push({type:"listen",tts:w[0],t:w[1],src:d}));
     day.sent.forEach(w=>pool.push({type:"squiz",q:w[0],t:w[1],src:d}));
     day.quiz.forEach(w=>pool.push({type:"quiz",q:w[0],o:w[1],a:w[2],src:d}));
+    (day.dlg||[]).forEach(x=>{if(x[1]&&x[2])pool.push({type:"dlgq",tts:x[1],t:x[2],src:d})});
+    (((day.gnote||{}).ex)||[]).forEach(x=>{if(x[0]&&x[1])pool.push({type:"exq",f:x[0],t:x[1],src:d})});
     const one=pickN(pool,1)[0];if(one)items.push(one);}
   PLAY={lang:VIEW.lang,review:"spaced",items:shuffle(items).slice(0,12),idx:0,right:0};
   $("qscore").textContent=`0✓ / ${PLAY.items.length}`;
@@ -775,6 +781,21 @@ function renderGateQ(){
     const pool=[];const days=CK[PLAY.lang].days;for(const k in days)days[k].sent.forEach(x=>{if(!pool.includes(x[0]))pool.push(x[0])});
     const grid=el("div","opt-grid");
     shuffle([it.q,...pickN(pool.filter(x=>x!==it.q),3)]).forEach(o=>{const b=el("div","opt",o);b.onclick=()=>pick(b,o===it.q,it);grid.appendChild(b)});
+    st.appendChild(grid);
+  }else if(it.type==="dlgq"){
+    st.appendChild(el("div","prompt",'<span class="hint">🔊 对话里这句话是什么意思？</span>'));
+    const row=el("div","row-between");const tt=el("button","tts-btn","🔊");tt.onclick=()=>speak(it.tts,lang.voice);row.appendChild(tt);st.appendChild(row);
+    const pool=[];const days=CK[PLAY.lang].days;for(const k in days)(days[k].dlg||[]).forEach(x=>{if(x[2]&&!pool.includes(x[2]))pool.push(x[2])});
+    const grid=el("div","opt-grid");
+    shuffle([it.t,...pickN(pool.filter(x=>x!==it.t),3)]).forEach(o=>{const b=el("div","opt",o);b.onclick=()=>pick(b,o===it.t,it);grid.appendChild(b)});
+    st.appendChild(grid);
+  }else if(it.type==="exq"){
+    st.appendChild(el("div","prompt",`看到意思，选出对应的 ${CK[PLAY.lang].name}例句`));
+    st.appendChild(el("div","hint",it.t));
+    it._ans=it.f;
+    const pool=[];const days=CK[PLAY.lang].days;for(const k in days)(((days[k].gnote||{}).ex)||[]).forEach(x=>{if(x[0]&&!pool.includes(x[0]))pool.push(x[0])});
+    const grid=el("div","opt-grid");
+    shuffle([it.f,...pickN(pool.filter(x=>x!==it.f),3)]).forEach(o=>{const b=el("div","opt",o);b.onclick=()=>pick(b,o===it.f,it);grid.appendChild(b)});
     st.appendChild(grid);
   }else if(it.type==="mocklisten"){
     st.appendChild(el("div","prompt",'<span class="hint">🔊 听音频，选出答案</span>'));
