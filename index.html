@@ -428,7 +428,7 @@ function certOf(l,d){const dd=CK[l]&&CK[l].days&&CK[l].days[String(d)];return (d
 /* ---------- 题库(随课程持续补充; 已核对的课才进) ---------- */
 /* 每课: {words:[[词,读法?,义]...], phrases:[[文本,义]...], sent:[[句,义]...], quiz:[[题,选项,答案idx]...]} */
 const CK = {};
-const LANG_META = {"ver":"a4ff273f","langs":{"ja":{"name":"日本語","voice":"ja-JP","days":155},"ko":{"name":"한국어","voice":"ko-KR","days":155},"fr":{"name":"Français","voice":"fr-FR","days":155},"es":{"name":"Español","voice":"es-ES","days":155}}};
+const LANG_META = {"ver":"49ae3dfb","langs":{"ja":{"name":"日本語","voice":"ja-JP","days":155},"ko":{"name":"한국어","voice":"ko-KR","days":155},"fr":{"name":"Français","voice":"fr-FR","days":155},"es":{"name":"Español","voice":"es-ES","days":155}}};
 /* ---------- 按语言懒加载(2026-12-21 v2.9.1): 数据拆成 data_<lang>.json ---------- */
 const _ckPending={};
 function ensureLang(l){
@@ -707,6 +707,11 @@ function _openLevel(d){
       it.appendChild(el("div","si-body",`<span class="w">${x[0]}：${x[1]}</span><span class="m">${x[2]||""}</span>`));
       const acts=el("div","si-acts");const tt=el("button","tts-btn","🔊");tt.onclick=()=>speak(x[1],lang.voice);acts.appendChild(tt);
       it.appendChild(acts);st.appendChild(it)});
+  }
+  /* v2.9.2: 🔁 旧词回环 —— 前 1/3/7 课的词在当天语法里重现 + 补齐当天没进课文的新词 */
+  if((day.recycle||[]).length){
+    st.appendChild(el("div","study-sec","🔁 旧词回环 · 前几课的词再遇见一次"));
+    day.recycle.forEach(x=>st.appendChild(studyRow(x[0],"",x[1],lang)));
   }
   st.appendChild(el("div","study-note","点🔊跟读几遍，然后进入闯关考这一课 👇"));
   const b=el("div","btns");
