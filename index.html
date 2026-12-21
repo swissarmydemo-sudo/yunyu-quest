@@ -428,7 +428,7 @@ function certOf(l,d){const dd=CK[l]&&CK[l].days&&CK[l].days[String(d)];return (d
 /* ---------- 题库(随课程持续补充; 已核对的课才进) ---------- */
 /* 每课: {words:[[词,读法?,义]...], phrases:[[文本,义]...], sent:[[句,义]...], quiz:[[题,选项,答案idx]...]} */
 const CK = {};
-const LANG_META = {"ver":"dcd51ad0","langs":{"ja":{"name":"日本語","voice":"ja-JP","days":155},"ko":{"name":"한국어","voice":"ko-KR","days":155},"fr":{"name":"Français","voice":"fr-FR","days":155},"es":{"name":"Español","voice":"es-ES","days":155}}};
+const LANG_META = {"ver":"3fcd4d52","langs":{"ja":{"name":"日本語","voice":"ja-JP","days":155},"ko":{"name":"한국어","voice":"ko-KR","days":155},"fr":{"name":"Français","voice":"fr-FR","days":155},"es":{"name":"Español","voice":"es-ES","days":155}}};
 /* ---------- 按语言懒加载(2026-12-21 v2.9.1): 数据拆成 data_<lang>.json ---------- */
 const _ckPending={};
 function ensureLang(l){
